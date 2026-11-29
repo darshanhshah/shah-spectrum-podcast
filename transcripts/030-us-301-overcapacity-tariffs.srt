@@ -1,0 +1,284 @@
+1
+00:00:00,136 --> 00:00:02,556
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,556 --> 00:00:04,533
+If you're new here, welcome.
+
+3
+00:00:04,533 --> 00:00:07,637
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:07,637 --> 00:00:12,129
+{happy}The United States has proposed two duty rates for Indian goods.
+
+5
+00:00:12,129 --> 00:00:14,758
+One is up to twenty-five per cent.
+
+6
+00:00:14,758 --> 00:00:16,359
+The other is seventeen.
+
+7
+00:00:16,359 --> 00:00:22,130
+So what decides which one India pays, and how does that compare with its rivals?
+
+8
+00:00:22,130 --> 00:00:23,011
+{happy}Hi, I'm Mittal Shah.
+
+9
+00:00:23,011 --> 00:00:25,396
+Let's take it one piece at a time.
+
+10
+00:00:25,396 --> 00:00:26,649
+{fluent}First, what happened.
+
+11
+00:00:26,649 --> 00:00:32,824
+On Wednesday, the twenty-fifth of November, the Office of the United States Trade
+
+12
+00:00:32,824 --> 00:00:39,169
+Representative proposed new import duties on fourteen economies, India among them.
+
+13
+00:00:39,169 --> 00:00:44,070
+A duty, also called a tariff, is simply a tax charged on imported goods.
+
+14
+00:00:44,070 --> 00:00:47,757
+It comes under a trade law called Section three-oh-one.
+
+15
+00:00:47,757 --> 00:00:50,408
+And it is a proposal, not a final decision.
+
+16
+00:00:50,408 --> 00:00:53,041
+We have not read the official notice itself.
+
+17
+00:00:53,041 --> 00:00:58,761
+These figures come from several legal summaries that agree with one another.
+
+18
+00:00:59,184 --> 00:01:01,701
+So why is the United States doing this?
+
+19
+00:01:01,701 --> 00:01:03,922
+The reason given is "structural excess capacity".
+
+20
+00:01:03,922 --> 00:01:09,481
+The investigation describes that as industrial capacity that sits underused, and is
+
+21
+00:01:09,481 --> 00:01:11,383
+supported by government action.
+
+22
+00:01:11,383 --> 00:01:16,436
+It looks for signs such as large and lasting trade surpluses, factories running well
+
+23
+00:01:16,436 --> 00:01:20,130
+below what they could make, and companies that make losses.
+
+24
+00:01:20,130 --> 00:01:25,877
+The government action it lists includes subsidies, cheap state lending and held-down
+
+25
+00:01:25,877 --> 00:01:26,477
+wages.
+
+26
+00:01:26,830 --> 00:01:29,479
+Now, here is the part that matters for India.
+
+27
+00:01:29,479 --> 00:01:32,495
+The proposal is for up to twenty-five per cent.
+
+28
+00:01:32,495 --> 00:01:36,587
+"Up to" means twenty-five is the highest figure in the proposal.
+
+29
+00:01:36,587 --> 00:01:41,325
+And it falls to seventeen per cent if India reaches a trade agreement that the
+
+30
+00:01:41,325 --> 00:01:43,161
+United States accepts as meeting its terms.
+
+31
+00:01:43,444 --> 00:01:44,821
+So what do Indian goods pay today?
+
+32
+00:01:44,821 --> 00:01:51,493
+Since the twenty-fourth of July, most face an extra ten per cent, under that same
+
+33
+00:01:51,493 --> 00:01:52,940
+law, after a forced-labour investigation.
+
+34
+00:01:52,940 --> 00:01:58,292
+The new rate is described as taking that ten per cent into account, so the two may
+
+35
+00:01:58,292 --> 00:01:59,441
+not simply add up.
+
+36
+00:01:59,441 --> 00:02:04,255
+But the summaries do not show the arithmetic, so we cannot yet say what the extra
+
+37
+00:02:04,255 --> 00:02:06,126
+duty would finally be.
+
+38
+00:02:06,621 --> 00:02:08,840
+Now, how does India compare?
+
+39
+00:02:08,840 --> 00:02:10,341
+Here are the others.
+
+40
+00:02:10,341 --> 00:02:13,203
+These are proposed figures, not what anyone pays today.
+
+41
+00:02:13,203 --> 00:02:17,958
+Vietnam faces up to thirty-five per cent, or twenty with an agreement.
+
+42
+00:02:17,958 --> 00:02:21,785
+Singapore faces up to twenty, or ten with one.
+
+43
+00:02:21,785 --> 00:02:26,738
+China faces up to twenty, with a possible forty if the United States judges its
+
+44
+00:02:26,738 --> 00:02:28,828
+engagement inadequate.
+
+45
+00:02:28,828 --> 00:02:34,005
+Japan, the European Union and South Korea are proposed at up to fifteen.
+
+46
+00:02:34,005 --> 00:02:40,158
+Five others, Bangladesh, Indonesia, Malaysia, Thailand and Cambodia, are at up to
+
+47
+00:02:40,158 --> 00:02:40,758
+eighteen.
+
+48
+00:02:40,622 --> 00:02:45,171
+So the lower figure is tied to a deal for India, Vietnam and Singapore, and the rest
+
+49
+00:02:45,171 --> 00:02:46,709
+have a single figure.
+
+50
+00:02:47,074 --> 00:02:48,962
+On the same thread, what is left out?
+
+51
+00:02:48,962 --> 00:02:54,757
+Goods already hit by separate duties, such as steel, aluminium, copper and cars, are
+
+52
+00:02:54,757 --> 00:02:59,401
+left out of this proposal for India and twelve of the other economies.
+
+53
+00:02:59,401 --> 00:03:05,143
+Mexico and Norway were also investigated, but no proposal has been announced for
+
+54
+00:03:05,143 --> 00:03:05,743
+them.
+
+55
+00:03:05,765 --> 00:03:07,140
+Now, what do we not know?
+
+56
+00:03:07,140 --> 00:03:11,160
+None of the summaries gives a start date for any duty.
+
+57
+00:03:11,160 --> 00:03:14,286
+Written comments are due on the fifth of January.
+
+58
+00:03:14,286 --> 00:03:19,713
+A public hearing begins on the twenty-fifth of January in Washington, and a final
+
+59
+00:03:19,713 --> 00:03:24,413
+decision is reported to be expected in early twenty twenty-seven.
+
+60
+00:03:24,413 --> 00:03:28,861
+We also do not know why India's rate was set where it was, because the summaries
+
+61
+00:03:28,861 --> 00:03:32,251
+give no India-specific reasoning.
+
+62
+00:03:32,251 --> 00:03:33,255
+{happy}To sum up:
+
+63
+00:03:33,255 --> 00:03:38,401
+the United States has proposed a duty of up to twenty-five per cent on Indian goods,
+
+64
+00:03:38,401 --> 00:03:42,748
+or seventeen if India agrees a deal the United States accepts.
+
+65
+00:03:42,748 --> 00:03:48,118
+It is open for comment, and the open question is what a deal would be worth to India
+
+66
+00:03:48,118 --> 00:03:49,471
+next to its rivals.
+
+67
+00:03:49,471 --> 00:03:54,258
+{happy}Before you go, we covered the trade deal itself in episode twenty-three,
+
+68
+00:03:54,258 --> 00:03:56,145
+"India and the US trade deal:
+
+69
+00:03:56,145 --> 00:03:59,614
+what applies today", on the nineteenth of November.
+
+70
+00:03:59,614 --> 00:04:01,742
+The link is in the description.
+
+71
+00:04:01,742 --> 00:04:04,642
+{happy}Thanks for listening, and see you in the next episode!
+
