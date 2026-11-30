@@ -25,6 +25,20 @@ Narrated by an AI-generated voice. Made to explain the news, not as investment a
     <itunes:type>episodic</itunes:type>
     <!-- EPISODES: newest first. Add items with scripts/add_episode.py -->
     <item>
+      <title>Bitcoin falls while shares rise: why the old link broke in November</title>
+      <description>In November 2026 bitcoin kept sliding for an eighth straight week while US shares had their best week since April 2025. We explain what has been reported: record outflows from US spot bitcoin funds, forced selling of leveraged positions, and a rush into protective put options, and why analysts still disagree on the cause. Sources: CoinDesk reports of 27 and 30 Nov 2026, citing Farside Investors, CoinGlass and Deribit data (reported figures, not independently verified). Facts as of 30 Nov 2026; the US jobs report on 4 Dec and the Fed meeting on 9 Dec may change the picture. Explanation only, not investment advice. Narrated by an AI-generated version of Mittal Shah&#x27;s voice.</description>
+      <itunes:summary>In November 2026 bitcoin kept sliding for an eighth straight week while US shares had their best week since April 2025. We explain what has been reported: record outflows from US spot bitcoin funds, forced selling of leveraged positions, and a rush into protective put options, and why analysts still disagree on the cause. Sources: CoinDesk reports of 27 and 30 Nov 2026, citing Farside Investors, CoinGlass and Deribit data (reported figures, not independently verified). Facts as of 30 Nov 2026; the US jobs report on 4 Dec and the Fed meeting on 9 Dec may change the picture. Explanation only, not investment advice. Narrated by an AI-generated version of Mittal Shah&#x27;s voice.</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 23:46:40 +0000</pubDate>
+      <guid isPermaLink="false">032-bitcoin-slide.mp3</guid>
+      <enclosure url="https://darshanhshah.github.io/shah-spectrum-podcast/episodes/032-bitcoin-slide.mp3" length="4003740" type="audio/mpeg"/>
+      <itunes:duration>250</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://darshanhshah.github.io/shah-spectrum-podcast/transcripts/032-bitcoin-slide.vtt" type="text/vtt" language="en"/>
+      <podcast:transcript url="https://darshanhshah.github.io/shah-spectrum-podcast/transcripts/032-bitcoin-slide.srt" type="application/x-subrip" language="en"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>32</itunes:episode>
+    </item>
+    <item>
       <title>CrowdStrike to buy Zscaler in a $43.9 billion all-stock deal: what is really being bought</title>
       <description>On 23 November 2026 CrowdStrike announced it will buy Zscaler in an all-stock deal that values Zscaler at about $43.9 billion. We explain what each company does, why they say one platform beats two, what the deal needs before it closes, and what is not yet known. Sources: CrowdStrike press release and SEC 8-K filings of 23 November 2026, including the voting agreement with Zscaler&#x27;s founder. Facts as of 30 Nov 2026. Both companies are listed; this is explanation only, not investment advice. Narrated by an AI-generated version of Mittal Shah&#x27;s voice.</description>
       <itunes:summary>On 23 November 2026 CrowdStrike announced it will buy Zscaler in an all-stock deal that values Zscaler at about $43.9 billion. We explain what each company does, why they say one platform beats two, what the deal needs before it closes, and what is not yet known. Sources: CrowdStrike press release and SEC 8-K filings of 23 November 2026, including the voting agreement with Zscaler&#x27;s founder. Facts as of 30 Nov 2026. Both companies are listed; this is explanation only, not investment advice. Narrated by an AI-generated version of Mittal Shah&#x27;s voice.</itunes:summary>

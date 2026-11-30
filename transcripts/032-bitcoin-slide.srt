@@ -1,0 +1,308 @@
+1
+00:00:00,140 --> 00:00:02,819
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,819 --> 00:00:05,054
+If you're new here, welcome.
+
+3
+00:00:05,054 --> 00:00:08,972
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:08,972 --> 00:00:14,981
+{happy}America's S-and-P five hundred index had its best week since April last year.
+
+5
+00:00:14,981 --> 00:00:18,975
+Bitcoin, over the same days, lost ground for an eighth week in a row.
+
+6
+00:00:18,975 --> 00:00:22,154
+So why did bitcoin stop moving with tech shares?
+
+7
+00:00:22,154 --> 00:00:23,452
+{happy}I'm Mittal Shah.
+
+8
+00:00:23,452 --> 00:00:26,020
+Let's look at what is going on underneath.
+
+9
+00:00:26,020 --> 00:00:26,724
+{fluent}First, what happened.
+
+10
+00:00:26,724 --> 00:00:32,786
+Bitcoin is the best-known cryptocurrency, a digital coin that is not issued by any
+
+11
+00:00:32,786 --> 00:00:33,535
+government.
+
+12
+00:00:33,535 --> 00:00:39,051
+By Monday, the thirtieth of November, it had fallen about twenty-three per cent in
+
+13
+00:00:39,051 --> 00:00:41,381
+the month, to around fifty-nine thousand dollars.
+
+14
+00:00:41,381 --> 00:00:47,514
+According to reports, that puts it on course for its steepest monthly drop since
+
+15
+00:00:47,514 --> 00:00:50,772
+June twenty twenty-two, and the month had not yet closed.
+
+16
+00:00:50,772 --> 00:00:55,797
+Most figures here come from a single news report, so treat them as reported, not
+
+17
+00:00:55,797 --> 00:00:56,407
+confirmed.
+
+18
+00:00:56,755 --> 00:00:57,630
+Now, the contrast.
+
+19
+00:00:57,630 --> 00:01:02,999
+In the same week, the S-and-P five hundred had that best week since April, and the
+
+20
+00:01:02,999 --> 00:01:05,501
+chip maker Nvidia also rose sharply.
+
+21
+00:01:05,501 --> 00:01:09,530
+The old habit has been for bitcoin to move with tech shares.
+
+22
+00:01:09,530 --> 00:01:11,235
+Last week, they did not.
+
+23
+00:01:11,728 --> 00:01:13,773
+So what is pulling bitcoin down?
+
+24
+00:01:13,773 --> 00:01:17,864
+Reports point to three things inside the crypto market itself.
+
+25
+00:01:17,864 --> 00:01:19,822
+None is proven as the cause.
+
+26
+00:01:19,822 --> 00:01:21,750
+They are the pieces on the table.
+
+27
+00:01:22,039 --> 00:01:23,200
+The first is money leaving funds.
+
+28
+00:01:23,200 --> 00:01:28,499
+A spot bitcoin exchange-traded fund, or ETF, is a fund that holds real bitcoin, and
+
+29
+00:01:28,499 --> 00:01:30,830
+its shares trade on a stock exchange.
+
+30
+00:01:30,830 --> 00:01:33,415
+Money leaving such funds is called outflows.
+
+31
+00:01:33,415 --> 00:01:38,823
+On Friday, the twenty-seventh, these American funds saw about three hundred and
+
+32
+00:01:38,823 --> 00:01:44,319
+eighty-nine million dollars flow out, the eighth trading day in a row of money
+
+33
+00:01:44,319 --> 00:01:44,919
+leaving.
+
+34
+00:01:44,831 --> 00:01:50,288
+For the whole month, outflows were reported at about five point eight billion
+
+35
+00:01:50,288 --> 00:01:54,887
+dollars, the largest for any month on record, with a day still to go.
+
+36
+00:01:55,310 --> 00:01:57,288
+The second is forced selling.
+
+37
+00:01:57,288 --> 00:01:59,893
+Some traders borrow money to make bigger bets.
+
+38
+00:01:59,893 --> 00:02:01,890
+That is called leverage.
+
+39
+00:02:01,890 --> 00:02:06,707
+When the price moves against them, the exchange closes their positions
+
+40
+00:02:06,707 --> 00:02:08,100
+automatically.
+
+41
+00:02:08,100 --> 00:02:12,814
+That is a liquidation, and it adds more selling to a falling market.
+
+42
+00:02:12,814 --> 00:02:18,224
+In one twenty-four-hour stretch, a report put the total across crypto at about three
+
+43
+00:02:18,224 --> 00:02:21,137
+hundred and fifty-five million dollars of such positions.
+
+44
+00:02:21,448 --> 00:02:22,540
+The third is protection.
+
+45
+00:02:22,540 --> 00:02:27,482
+Traders can buy a put option, which is a contract that gains value when a price
+
+46
+00:02:27,482 --> 00:02:28,082
+falls.
+
+47
+00:02:27,714 --> 00:02:33,654
+On one options exchange, Deribit, puts for contracts expiring up to the eleventh of
+
+48
+00:02:33,654 --> 00:02:37,305
+December outnumbered calls almost two to one.
+
+49
+00:02:37,305 --> 00:02:42,994
+A call is the opposite contract, one that gains when a price rises.
+
+50
+00:02:42,994 --> 00:02:45,002
+A week earlier, calls had led.
+
+51
+00:02:45,002 --> 00:02:47,354
+That tells us what traders were paying for.
+
+52
+00:02:47,354 --> 00:02:49,470
+It does not tell us what will happen.
+
+53
+00:02:49,872 --> 00:02:53,469
+Now, why does the Federal Reserve come into this?
+
+54
+00:02:53,469 --> 00:02:55,795
+The Fed is America's central bank.
+
+55
+00:02:55,795 --> 00:02:57,725
+It meets on the ninth of December.
+
+56
+00:02:57,725 --> 00:03:02,849
+Before that, on Friday the fourth, America's jobs report is due, with economists
+
+57
+00:03:02,849 --> 00:03:06,059
+expecting about eighty-five thousand new jobs.
+
+58
+00:03:06,059 --> 00:03:12,480
+One report says a number above that could give the Fed room to raise interest rates.
+
+59
+00:03:12,480 --> 00:03:14,235
+That is one report's framing, not a settled fact.
+
+60
+00:03:14,548 --> 00:03:15,954
+So what do we not know?
+
+61
+00:03:15,954 --> 00:03:18,921
+The month's figures shift through the day:
+
+62
+00:03:18,921 --> 00:03:22,884
+one report said about twenty per cent a few days earlier.
+
+63
+00:03:22,884 --> 00:03:28,580
+We do not know whether the funds' outflows are a cause of the fall or a result of
+
+64
+00:03:28,580 --> 00:03:29,180
+it.
+
+65
+00:03:28,827 --> 00:03:30,538
+And we do not know what the Fed will do.
+
+66
+00:03:30,538 --> 00:03:31,445
+{happy}To sum up:
+
+67
+00:03:31,445 --> 00:03:37,009
+shares rose and bitcoin did not, so the old pattern of crypto following tech shares
+
+68
+00:03:37,009 --> 00:03:38,204
+did not hold last week.
+
+69
+00:03:38,204 --> 00:03:42,339
+The pressure reported is inside crypto:
+
+70
+00:03:42,339 --> 00:03:45,217
+money leaving funds, forced selling and traders buying protection.
+
+71
+00:03:45,217 --> 00:03:46,913
+Why, exactly, is still debated.
+
+72
+00:03:46,913 --> 00:03:51,714
+{happy}This is news and explanation, not investment advice.
+
+73
+00:03:51,714 --> 00:03:57,996
+Before you go, we covered an earlier crypto story in episode twelve, "The Binance
+
+74
+00:03:57,996 --> 00:03:58,596
+hack:
+
+75
+00:03:58,270 --> 00:04:02,762
+how six point three billion dollars left an exchange", on the second of November.
+
+76
+00:04:02,762 --> 00:04:06,781
+You can find it in our episode list.
+
+77
+00:04:06,781 --> 00:04:09,826
+{happy}Thanks for listening, and see you in the next episode!
+
