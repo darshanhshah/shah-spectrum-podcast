@@ -1,0 +1,312 @@
+1
+00:00:00,131 --> 00:00:02,609
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,609 --> 00:00:04,589
+If you're new here, welcome.
+
+3
+00:00:04,589 --> 00:00:08,311
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:08,311 --> 00:00:12,877
+{happy}One company protects the laptops and phones that employees use.
+
+5
+00:00:12,877 --> 00:00:19,022
+Another protects the connections those devices use to reach the internet.
+
+6
+00:00:19,022 --> 00:00:23,708
+Now one wants to buy the other, in a deal that values it at forty-three point nine
+
+7
+00:00:23,708 --> 00:00:24,630
+billion dollars.
+
+8
+00:00:24,630 --> 00:00:29,011
+So why would a customer prefer one security supplier to two?
+
+9
+00:00:29,011 --> 00:00:30,340
+{happy}I'm Mittal Shah.
+
+10
+00:00:30,340 --> 00:00:32,334
+Let's look at what is really being bought.
+
+11
+00:00:32,334 --> 00:00:33,395
+{fluent}First, what happened.
+
+12
+00:00:33,395 --> 00:00:39,033
+On Monday, the twenty-third of November, CrowdStrike announced that it will buy
+
+13
+00:00:39,033 --> 00:00:39,692
+zee-scaler.
+
+14
+00:00:39,692 --> 00:00:44,808
+Both are cyber-security companies, and both are listed on the NAZ-dak stock
+
+15
+00:00:44,808 --> 00:00:45,530
+exchange.
+
+16
+00:00:45,530 --> 00:00:50,894
+The deal values zee-scaler at about forty-three point nine billion dollars, and it
+
+17
+00:00:50,894 --> 00:00:52,410
+is all stock, with no cash.
+
+18
+00:00:52,410 --> 00:00:57,319
+That means zee-scaler's shareholders receive CrowdStrike shares in place of their
+
+19
+00:00:57,319 --> 00:00:57,919
+own:
+
+20
+00:00:57,609 --> 00:01:02,638
+one point one three five CrowdStrike shares for every zee-scaler share.
+
+21
+00:01:03,094 --> 00:01:05,255
+Now, what does each one do?
+
+22
+00:01:05,255 --> 00:01:08,869
+CrowdStrike sells what is called endpoint security.
+
+23
+00:01:08,869 --> 00:01:12,844
+An endpoint is any device that connects to a company's network:
+
+24
+00:01:12,844 --> 00:01:14,696
+a laptop, a phone, a server.
+
+25
+00:01:14,696 --> 00:01:19,225
+Its software, called Falcon, watches those devices for attacks.
+
+26
+00:01:19,225 --> 00:01:21,733
+zee-scaler works on the other side:
+
+27
+00:01:21,733 --> 00:01:25,220
+the connections between those devices and the internet.
+
+28
+00:01:25,220 --> 00:01:28,090
+Its system sits in the path of those connections.
+
+29
+00:01:28,090 --> 00:01:33,233
+It follows an idea called zero trust, which means nobody and nothing is trusted just
+
+30
+00:01:33,233 --> 00:01:37,415
+because it is already inside the company network.
+
+31
+00:01:37,415 --> 00:01:42,901
+zee-scaler says it protects half of the Fortune 500, which is the list of America's
+
+32
+00:01:42,901 --> 00:01:43,956
+largest companies.
+
+33
+00:01:44,323 --> 00:01:45,166
+So why join them?
+
+34
+00:01:45,166 --> 00:01:47,549
+The companies put it in one phrase:
+
+35
+00:01:47,549 --> 00:01:51,244
+one platform, one data layer, one contract.
+
+36
+00:01:51,244 --> 00:01:52,529
+Here is what that means.
+
+37
+00:01:52,529 --> 00:01:58,155
+The companies' pitch is that customers today often have to join up device data and
+
+38
+00:01:58,155 --> 00:01:59,533
+network data themselves.
+
+39
+00:01:59,533 --> 00:02:03,984
+Their argument is that, with the data in one place, the clues from an attack that
+
+40
+00:02:03,984 --> 00:02:06,790
+crosses both can be read together.
+
+41
+00:02:07,331 --> 00:02:08,983
+Next, the customers.
+
+42
+00:02:08,983 --> 00:02:13,047
+About eight thousand of zee-scaler's customers do not yet buy from CrowdStrike.
+
+43
+00:02:13,047 --> 00:02:15,688
+That is the group the companies say they can sell to.
+
+44
+00:02:15,688 --> 00:02:21,237
+They have set targets of about one billion dollars a year in extra sales within
+
+45
+00:02:21,237 --> 00:02:26,393
+thirty months of closing, and five hundred million dollars a year in savings within
+
+46
+00:02:26,393 --> 00:02:28,012
+eighteen to twenty-four months.
+
+47
+00:02:28,012 --> 00:02:29,949
+Those are targets, not results.
+
+48
+00:02:30,346 --> 00:02:31,412
+Now, the people.
+
+49
+00:02:31,412 --> 00:02:37,985
+Jay CHOW-dree, zee-scaler's founder and chief executive, and his family trusts have
+
+50
+00:02:37,985 --> 00:02:40,518
+signed an agreement to vote for the deal.
+
+51
+00:02:40,518 --> 00:02:44,319
+The companies say that covers about a third of zee-scaler's shares.
+
+52
+00:02:44,319 --> 00:02:49,302
+That is a big head start, but not a majority, so zee-scaler's other shareholders
+
+53
+00:02:49,302 --> 00:02:51,582
+still have to approve.
+
+54
+00:02:51,582 --> 00:02:55,919
+Mister CHOW-dree will keep leading the zee-scaler business and join CrowdStrike's
+
+55
+00:02:55,919 --> 00:02:56,519
+board.
+
+56
+00:02:56,495 --> 00:02:58,465
+So what do outsiders make of it?
+
+57
+00:02:58,465 --> 00:03:04,868
+One analyst at TD Cowen says the combined company could compete better against Palo
+
+58
+00:03:04,868 --> 00:03:05,816
+Alto Networks.
+
+59
+00:03:05,816 --> 00:03:11,033
+An analyst at Forrester calls zee-scaler the biggest network asset that was still
+
+60
+00:03:11,033 --> 00:03:11,765
+for sale.
+
+61
+00:03:11,765 --> 00:03:17,935
+Another analyst says customers are now demanding consolidation, meaning fewer
+
+62
+00:03:17,935 --> 00:03:18,535
+suppliers.
+
+63
+00:03:18,423 --> 00:03:19,910
+These are views, not facts.
+
+64
+00:03:20,216 --> 00:03:21,157
+Now, what do we not know?
+
+65
+00:03:21,157 --> 00:03:26,946
+The companies expect the deal to close in the second half of CrowdStrike's fiscal
+
+66
+00:03:26,946 --> 00:03:30,435
+year twenty twenty-eight, which is the company's own financial year, not the
+
+67
+00:03:30,435 --> 00:03:31,499
+calendar year.
+
+68
+00:03:31,499 --> 00:03:38,569
+It still needs regulatory approvals, and before the announcement, one analyst at
+
+69
+00:03:38,569 --> 00:03:41,750
+Jefferies flagged possible scrutiny because of the size.
+
+70
+00:03:41,750 --> 00:03:47,524
+We have not read the full merger agreement, so details such as what happens if the
+
+71
+00:03:47,524 --> 00:03:49,962
+deal falls through are not covered here.
+
+72
+00:03:49,962 --> 00:03:51,137
+{happy}To sum up:
+
+73
+00:03:51,137 --> 00:03:54,113
+the price is the headline, but the bet underneath is simple.
+
+74
+00:03:54,113 --> 00:03:59,488
+It is that customers would rather buy protection for their devices and their
+
+75
+00:03:59,488 --> 00:04:05,562
+networks as one product, from one company, than stitch it together themselves.
+
+76
+00:04:05,562 --> 00:04:09,486
+Whether that works will show only after the two systems are joined.
+
+77
+00:04:09,486 --> 00:04:13,461
+{happy}This is news and explanation, not investment advice.
+
+78
+00:04:13,461 --> 00:04:16,738
+{happy}Thanks for listening, and see you in the next episode!
+
