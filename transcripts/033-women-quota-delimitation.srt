@@ -1,0 +1,288 @@
+1
+00:00:00,141 --> 00:00:02,719
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,719 --> 00:00:04,708
+If you're new here, welcome.
+
+3
+00:00:04,708 --> 00:00:08,890
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:08,890 --> 00:00:13,659
+{happy}On Tuesday, India's Lok Sabha, the lower house of Parliament, passed a bill
+
+5
+00:00:13,659 --> 00:00:16,452
+that would set aside a third of its seats for women.
+
+6
+00:00:16,452 --> 00:00:23,147
+The same package also raises the size of the Lok Sabha, and fixes how many seats
+
+7
+00:00:23,147 --> 00:00:23,897
+each state gets.
+
+8
+00:00:23,897 --> 00:00:26,149
+So why is a women's quota tied to a map?
+
+9
+00:00:26,149 --> 00:00:27,414
+{happy}I'm Mittal Shah.
+
+10
+00:00:27,414 --> 00:00:30,012
+Let's look at what is going on underneath.
+
+11
+00:00:30,012 --> 00:00:31,467
+{fluent}First, what happened.
+
+12
+00:00:31,467 --> 00:00:35,222
+On the first of December, the Lok Sabha passed the Constitution, hundred and
+
+13
+00:00:35,222 --> 00:00:37,675
+thirty-second Amendment Bill.
+
+14
+00:00:37,675 --> 00:00:42,664
+It went through by a vote of three hundred and sixty-three to one hundred and
+
+15
+00:00:42,664 --> 00:00:45,754
+sixty-six, with one abstention, according to reports.
+
+16
+00:00:45,754 --> 00:00:50,358
+A constitutional amendment needs two-thirds of the members present and voting, and
+
+17
+00:00:50,358 --> 00:00:51,668
+this cleared it.
+
+18
+00:00:51,668 --> 00:00:57,736
+Two linked bills, one on delimitation and one on Union Territories, passed by voice
+
+19
+00:00:57,736 --> 00:00:58,336
+vote.
+
+20
+00:00:58,216 --> 00:01:04,198
+The Rajya Sabha, the upper house, is reported to take it up next, on Wednesday.
+
+21
+00:01:04,628 --> 00:01:06,622
+Now, what is delimitation?
+
+22
+00:01:06,622 --> 00:01:11,979
+It is the redrawing of constituency boundaries, and the sharing of seats among
+
+23
+00:01:11,979 --> 00:01:13,479
+states, based on population.
+
+24
+00:01:13,479 --> 00:01:14,507
+Here is the catch.
+
+25
+00:01:14,507 --> 00:01:19,030
+India has kept each state's share of the current five hundred and forty-three Lok
+
+26
+00:01:19,030 --> 00:01:25,228
+Sabha seats frozen, using nineteen seventy-one census data, and that freeze is due
+
+27
+00:01:25,228 --> 00:01:28,492
+to end after the first census following twenty twenty-six.
+
+28
+00:01:28,492 --> 00:01:33,244
+If seats were simply re-shared on newer population numbers, states with slower
+
+29
+00:01:33,244 --> 00:01:36,776
+population growth, such as Tamil Nadu, could lose share.
+
+30
+00:01:36,776 --> 00:01:40,512
+PRS, a legislative research group, has worked it out:
+
+31
+00:01:40,512 --> 00:01:46,222
+under the two thousand and eleven census, Tamil Nadu would go from thirty-nine seats
+
+32
+00:01:46,222 --> 00:01:50,419
+to thirty-two if the total stayed at five hundred and forty-three.
+
+33
+00:01:50,836 --> 00:01:53,400
+So the package does something else.
+
+34
+00:01:53,400 --> 00:01:58,762
+It raises the cap on the Lok Sabha from five hundred and fifty to eight hundred and
+
+35
+00:01:58,762 --> 00:02:03,960
+fifty seats, up to eight hundred and fifteen from states and thirty-five from Union
+
+36
+00:02:03,960 --> 00:02:04,860
+Territories.
+
+37
+00:02:04,860 --> 00:02:10,552
+Every state and territory gets about a fifty per cent increase, and each state's
+
+38
+00:02:10,552 --> 00:02:13,227
+share is frozen again until twenty fifty-one.
+
+39
+00:02:13,227 --> 00:02:19,155
+Assembly seats in the states rise too, with the cap reported at six hundred and
+
+40
+00:02:19,155 --> 00:02:19,755
+fifty.
+
+41
+00:02:19,687 --> 00:02:22,769
+That is how the package links the women's quota and the map:
+
+42
+00:02:22,769 --> 00:02:25,859
+a third of a bigger Lok Sabha is a different number.
+
+43
+00:02:25,859 --> 00:02:28,154
+Our own sums, not official figures:
+
+44
+00:02:28,154 --> 00:02:32,988
+a third of five hundred and forty-three is one hundred and eighty-one seats, and a
+
+45
+00:02:32,988 --> 00:02:37,956
+third of the full eight hundred and fifty is about two hundred and eighty-three.
+
+46
+00:02:38,355 --> 00:02:41,431
+Second, why did this pass now, when an earlier version failed?
+
+47
+00:02:41,431 --> 00:02:46,902
+In April, a version of the amendment was defeated in the Lok Sabha, by two hundred
+
+48
+00:02:46,902 --> 00:02:51,862
+and ninety-eight votes in favour to two hundred and thirty against, short of the
+
+49
+00:02:51,862 --> 00:02:54,244
+two-thirds it needed, reports say.
+
+50
+00:02:54,244 --> 00:02:59,580
+This time, reports say the DMK, a Tamil Nadu party, and some other parties backed
+
+51
+00:02:59,580 --> 00:03:00,180
+it.
+
+52
+00:02:59,830 --> 00:03:01,581
+Other parties still object.
+
+53
+00:03:01,581 --> 00:03:06,907
+The Congress says a quota should not be tied to delimitation, and asks why the
+
+54
+00:03:06,907 --> 00:03:11,471
+twenty twenty-three women's quota law was not simply implemented.
+
+55
+00:03:11,471 --> 00:03:13,051
+The Samajwadi Party also opposes it.
+
+56
+00:03:13,051 --> 00:03:16,130
+These are their positions, as reported.
+
+57
+00:03:16,590 --> 00:03:18,248
+Now, what do we not know?
+
+58
+00:03:18,248 --> 00:03:19,528
+The bill is not yet law.
+
+59
+00:03:19,528 --> 00:03:23,921
+It still needs two-thirds in the Rajya Sabha, and, according to India's Home
+
+60
+00:03:23,921 --> 00:03:28,382
+Minister, Amit Shah, approval from at least half of the state legislatures.
+
+61
+00:03:28,382 --> 00:03:32,207
+Then the new seats and boundaries have to be worked out.
+
+62
+00:03:32,207 --> 00:03:38,581
+The government says the aim is a one-third quota at the twenty twenty-nine general
+
+63
+00:03:38,581 --> 00:03:39,346
+election.
+
+64
+00:03:39,346 --> 00:03:42,312
+One report calls that achievable, but far from guaranteed.
+
+65
+00:03:42,312 --> 00:03:44,139
+{happy}To sum up:
+
+66
+00:03:44,139 --> 00:03:48,216
+the government's design ties the quota to delimitation, and delimitation is
+
+67
+00:03:48,216 --> 00:03:52,124
+sensitive because it decides each state's share of seats.
+
+68
+00:03:52,124 --> 00:03:57,901
+Enlarging the Lok Sabha by about half is how the package tries to deal with both at
+
+69
+00:03:57,901 --> 00:03:58,501
+once.
+
+70
+00:03:58,403 --> 00:04:03,525
+Whether it works depends on the next votes, and on the redrawing that follows.
+
+71
+00:04:03,525 --> 00:04:08,827
+{happy}This is news and explanation, not investment advice or a political view.
+
+72
+00:04:08,827 --> 00:04:11,986
+{happy}Thanks for listening, and see you in the next episode!
+
