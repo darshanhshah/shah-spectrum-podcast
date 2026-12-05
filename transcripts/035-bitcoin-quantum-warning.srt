@@ -1,0 +1,328 @@
+1
+00:00:00,147 --> 00:00:02,913
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,913 --> 00:00:05,027
+If you're new here, welcome.
+
+3
+00:00:05,027 --> 00:00:08,148
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:08,148 --> 00:00:13,745
+{happy}Imagine a lock that millions of people trust, and a warning that a future
+
+5
+00:00:13,745 --> 00:00:16,730
+machine might one day copy its key.
+
+6
+00:00:16,730 --> 00:00:22,971
+Now imagine that some of the doors behind that lock belong to owners who may be
+
+7
+00:00:22,971 --> 00:00:25,865
+gone, or may have lost their keys, so they may never change the lock.
+
+8
+00:00:25,865 --> 00:00:29,320
+That, in short, is why bitcoin had such a rough Thursday.
+
+9
+00:00:29,320 --> 00:00:31,505
+{happy}Hi, I'm Mittal Shah.
+
+10
+00:00:31,505 --> 00:00:34,150
+Stay with me, and this will make sense.
+
+11
+00:00:34,150 --> 00:00:35,663
+{fluent}First, what happened.
+
+12
+00:00:35,663 --> 00:00:42,043
+On Wednesday, the second of December, America's National Security Agency, the NSA,
+
+13
+00:00:42,043 --> 00:00:46,269
+told the people who run the country's most sensitive computer systems to
+
+14
+00:00:46,269 --> 00:00:50,419
+"immediately accelerate" a move to new kinds of encryption.
+
+15
+00:00:50,419 --> 00:00:55,747
+Encryption is the maths that scrambles information so only the right person can read
+
+16
+00:00:55,747 --> 00:00:56,347
+it.
+
+17
+00:00:55,989 --> 00:01:01,126
+Bitcoin uses a close cousin of this maths, not to hide messages, but to prove who
+
+18
+00:01:01,126 --> 00:01:01,753
+owns which coins.
+
+19
+00:01:01,753 --> 00:01:03,277
+The reason the NSA gave:
+
+20
+00:01:03,277 --> 00:01:09,581
+artificial intelligence companies had disclosed recent discoveries that affect the
+
+21
+00:01:09,581 --> 00:01:13,264
+security of some encryption in use today.
+
+22
+00:01:13,670 --> 00:01:16,392
+Now, the same day brought a calmer message.
+
+23
+00:01:16,392 --> 00:01:22,685
+A joint statement from the White House cyber office, the NSA and America's cyber
+
+24
+00:01:22,685 --> 00:01:28,903
+defence agency said these advances "do not present an immediate and widespread
+
+25
+00:01:28,903 --> 00:01:29,503
+threat".
+
+26
+00:01:29,151 --> 00:01:32,634
+And the NSA's release did not mention bitcoin at all.
+
+27
+00:01:33,030 --> 00:01:37,754
+Even so, by Thursday, bitcoin had fallen more than a tenth in a day, to about
+
+28
+00:01:37,754 --> 00:01:39,556
+fifty-one thousand dollars.
+
+29
+00:01:39,556 --> 00:01:43,160
+That is its lowest level since August twenty twenty-four.
+
+30
+00:01:43,160 --> 00:01:46,989
+Over a billion dollars of borrowed bets were forced shut.
+
+31
+00:01:47,381 --> 00:01:51,210
+So why did a warning that never named bitcoin hit it so hard?
+
+32
+00:01:51,210 --> 00:01:54,138
+Last week's pressure came from inside crypto.
+
+33
+00:01:54,138 --> 00:01:56,226
+This week, the trigger came from outside.
+
+34
+00:01:56,226 --> 00:02:00,244
+It comes down to how bitcoin proves who owns what.
+
+35
+00:02:00,724 --> 00:02:02,172
+Here is how it works.
+
+36
+00:02:02,172 --> 00:02:04,905
+Bitcoin ownership rests on a pair of keys.
+
+37
+00:02:04,905 --> 00:02:08,706
+A public key, which others can see, and a private key, which only the owner holds.
+
+38
+00:02:08,706 --> 00:02:13,751
+The two are linked by a type of maths called elliptic curves.
+
+39
+00:02:13,751 --> 00:02:19,594
+Today's computers cannot work backwards from the public key to the private one.
+
+40
+00:02:19,594 --> 00:02:25,058
+But a large enough quantum computer, a very different kind of machine that does not
+
+41
+00:02:25,058 --> 00:02:27,276
+yet exist, could in theory do exactly that.
+
+42
+00:02:27,276 --> 00:02:30,297
+And whoever has the private key can move the coins.
+
+43
+00:02:30,744 --> 00:02:32,918
+Now, the detail that matters.
+
+44
+00:02:32,918 --> 00:02:36,050
+For most coins, the public key stays hidden until they are spent.
+
+45
+00:02:36,050 --> 00:02:37,394
+But not for all of them.
+
+46
+00:02:37,394 --> 00:02:43,409
+One study estimates that about three in ten bitcoins sit in addresses where the
+
+47
+00:02:43,409 --> 00:02:44,692
+public key is already visible.
+
+48
+00:02:44,692 --> 00:02:49,635
+Most of those can be protected, by owners moving their coins to fresh addresses.
+
+49
+00:02:49,635 --> 00:02:54,879
+About one in ten of all bitcoins, though, sit in older address types that show the
+
+50
+00:02:54,879 --> 00:02:56,999
+key by design.
+
+51
+00:02:57,640 --> 00:02:59,500
+And this is where it gets tricky.
+
+52
+00:02:59,500 --> 00:03:04,588
+Among the oldest coins are about one million that researchers link to Satoshi
+
+53
+00:03:04,588 --> 00:03:06,867
+Nakamoto, bitcoin's unknown creator.
+
+54
+00:03:06,867 --> 00:03:12,923
+They have never moved since they were mined, around twenty oh nine and twenty ten.
+
+55
+00:03:12,923 --> 00:03:18,812
+If the owner is gone, or the keys are lost, nobody can move them to safety.
+
+56
+00:03:18,812 --> 00:03:24,112
+On Thursday, several wallets that had sat untouched for about seventeen years did
+
+57
+00:03:24,112 --> 00:03:25,752
+move coins to newer formats.
+
+58
+00:03:25,752 --> 00:03:28,479
+Whether those were their owners, nobody knows.
+
+59
+00:03:28,807 --> 00:03:30,017
+So can bitcoin be fixed?
+
+60
+00:03:30,017 --> 00:03:30,775
+Partly, yes.
+
+61
+00:03:30,775 --> 00:03:36,428
+Developers have draft proposals for new, safer address types, and one report says
+
+62
+00:03:36,428 --> 00:03:40,984
+developers have promised formal proposals by the end of January.
+
+63
+00:03:40,984 --> 00:03:44,672
+But a new lock only helps people who move their coins into it.
+
+64
+00:03:44,672 --> 00:03:47,839
+For the coins that cannot move, the choices are hard:
+
+65
+00:03:47,839 --> 00:03:52,666
+leave them exposed, or agree to freeze them after a deadline.
+
+66
+00:03:52,666 --> 00:03:57,363
+Freezing would mean changing a rule many holders see as untouchable:
+
+67
+00:03:57,363 --> 00:03:59,554
+that nobody can take your coins.
+
+68
+00:04:00,056 --> 00:04:02,156
+Now, what do we not know?
+
+69
+00:04:02,156 --> 00:04:06,818
+We do not know what the AI discoveries are; they have not been made public in
+
+70
+00:04:06,818 --> 00:04:07,418
+detail.
+
+71
+00:04:07,218 --> 00:04:09,643
+Nobody has shown an attack on bitcoin.
+
+72
+00:04:09,643 --> 00:04:14,970
+And a White House memo from June says a quantum computer able to break today's
+
+73
+00:04:14,970 --> 00:04:20,385
+encryption is not yet known to exist, though one may come in the coming decade.
+
+74
+00:04:20,385 --> 00:04:22,755
+{happy}To sum up:
+
+75
+00:04:22,755 --> 00:04:27,671
+the warning did not name bitcoin, and officials said there is no immediate threat.
+
+76
+00:04:27,671 --> 00:04:32,376
+What seems to have worried traders was the question of time, and of the coins whose
+
+77
+00:04:32,376 --> 00:04:34,035
+owners may never move them.
+
+78
+00:04:34,035 --> 00:04:37,620
+{happy}This is news and explanation, not investment advice.
+
+79
+00:04:37,620 --> 00:04:44,123
+And before you go, we covered bitcoin's November slide in episode thirty-two,
+
+80
+00:04:44,123 --> 00:04:46,462
+"Bitcoin falls while shares rise:
+
+81
+00:04:46,462 --> 00:04:50,552
+why the old link broke in November", on the first of December.
+
+82
+00:04:50,552 --> 00:04:53,998
+{happy}Thanks for listening, and see you in the next episode!
+
