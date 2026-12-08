@@ -1,0 +1,280 @@
+1
+00:00:00,125 --> 00:00:02,459
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,459 --> 00:00:04,552
+If you're new here, welcome.
+
+3
+00:00:04,552 --> 00:00:08,383
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:08,383 --> 00:00:14,798
+{happy}At ten o'clock on Monday morning in Singapore, while offices across Asia were
+
+5
+00:00:14,798 --> 00:00:20,038
+opening, American shares began trading on New York's public exchanges too.
+
+6
+00:00:20,038 --> 00:00:20,978
+Not for an hour.
+
+7
+00:00:20,978 --> 00:00:22,239
+For the whole Asian working day.
+
+8
+00:00:22,239 --> 00:00:28,456
+So what changed, and is a market at three in the morning really the same market?
+
+9
+00:00:28,456 --> 00:00:29,991
+{happy}Hi, I'm Mittal Shah.
+
+10
+00:00:29,991 --> 00:00:32,304
+Let's take a walk around Wall Street's new clock.
+
+11
+00:00:32,304 --> 00:00:33,292
+{fluent}First, what happened.
+
+12
+00:00:33,292 --> 00:00:39,139
+From Sunday night New York time, the Nasdaq, the New York Stock Exchange's Arca
+
+13
+00:00:39,139 --> 00:00:43,765
+market and several others began trading American shares twenty-three hours a day,
+
+14
+00:00:43,765 --> 00:00:45,268
+five days a week.
+
+15
+00:00:45,268 --> 00:00:50,406
+The new overnight session runs from nine at night to four in the morning in New
+
+16
+00:00:50,406 --> 00:00:51,006
+York.
+
+17
+00:00:50,651 --> 00:00:55,716
+That is ten in the morning to five in the evening in Singapore, and half past seven
+
+18
+00:00:55,716 --> 00:00:58,919
+in the morning to half past two in the afternoon in India.
+
+19
+00:00:58,919 --> 00:01:03,980
+Then the usual early-morning session, before the main day opens, follows, so
+
+20
+00:01:03,980 --> 00:01:09,134
+American shares now trade on a public exchange right across the Asian day.
+
+21
+00:01:09,134 --> 00:01:14,949
+There is a one-hour break each day, and the market still closes at the weekend.
+
+22
+00:01:15,341 --> 00:01:17,661
+Now, here is a detail that surprises people.
+
+23
+00:01:17,661 --> 00:01:22,447
+Overnight trading in American shares was already happening.
+
+24
+00:01:22,447 --> 00:01:28,645
+It took place on private trading systems, run outside the public exchanges, where
+
+25
+00:01:28,645 --> 00:01:31,036
+prices were less visible to the public.
+
+26
+00:01:31,036 --> 00:01:35,679
+What changes now is that this trading moves onto public exchanges, where prices and
+
+27
+00:01:35,679 --> 00:01:38,878
+trades are reported publicly, as they happen.
+
+28
+00:01:38,878 --> 00:01:44,471
+An official at America's market regulator said the public record of prices would
+
+29
+00:01:44,471 --> 00:01:47,941
+cover about two-thirds of the week, up from less than half.
+
+30
+00:01:48,529 --> 00:01:50,233
+So why do it?
+
+31
+00:01:50,233 --> 00:01:51,824
+The Nasdaq puts it simply:
+
+32
+00:01:51,824 --> 00:01:55,965
+there is rising demand for American shares across the globe.
+
+33
+00:01:55,965 --> 00:02:01,261
+Part of it is ordinary investors in Asia, a small but growing group who until now
+
+34
+00:02:01,261 --> 00:02:05,184
+traded American shares overnight off the public exchanges.
+
+35
+00:02:05,184 --> 00:02:10,106
+And for the exchanges, it is a chance to win back business that had moved to those
+
+36
+00:02:10,106 --> 00:02:12,195
+private systems.
+
+37
+00:02:12,758 --> 00:02:14,770
+But let's be clear about the size.
+
+38
+00:02:14,770 --> 00:02:20,133
+Overnight trading was less than one per cent of all American share trading in the
+
+39
+00:02:20,133 --> 00:02:21,698
+April to June quarter.
+
+40
+00:02:21,698 --> 00:02:27,352
+That is up from about a tenth of one per cent in twenty twenty-one, so it is growing
+
+41
+00:02:27,352 --> 00:02:28,752
+fast, but from a tiny base.
+
+42
+00:02:28,752 --> 00:02:30,795
+And it is concentrated:
+
+43
+00:02:30,795 --> 00:02:35,882
+about ten names, mostly big technology companies and funds built to magnify a
+
+44
+00:02:35,882 --> 00:02:38,867
+share's daily moves, make up around half of it.
+
+45
+00:02:39,233 --> 00:02:40,548
+Which brings us to the catch:
+
+46
+00:02:40,548 --> 00:02:43,110
+fewer people trading means a thinner market.
+
+47
+00:02:43,110 --> 00:02:47,230
+Think of the spread, the gap between the best price a buyer will pay and the best
+
+48
+00:02:47,230 --> 00:02:49,099
+price a seller will accept.
+
+49
+00:02:49,099 --> 00:02:55,885
+For big American companies, that gap overnight has been about three times wider than
+
+50
+00:02:55,885 --> 00:02:57,281
+in the normal day.
+
+51
+00:02:57,281 --> 00:03:01,862
+A wider gap means you pay a little more to get in and get a little less to get out.
+
+52
+00:03:01,862 --> 00:03:03,992
+Thin markets also jump more.
+
+53
+00:03:03,992 --> 00:03:09,034
+And the overnight price limits, the furthest a price may move before trading is
+
+54
+00:03:09,034 --> 00:03:12,416
+paused, are set two to four times wider than in the day.
+
+55
+00:03:12,800 --> 00:03:14,021
+Now, the India link.
+
+56
+00:03:14,021 --> 00:03:19,547
+Many Indians already invest in American shares through apps that connect to brokers
+
+57
+00:03:19,547 --> 00:03:20,147
+abroad.
+
+58
+00:03:20,008 --> 00:03:23,531
+For them, the market's hours may now line up with their own day.
+
+59
+00:03:23,531 --> 00:03:28,596
+Whether a particular app offers the overnight session is up to the broker.
+
+60
+00:03:28,596 --> 00:03:33,202
+And the rules on how much money Indians can send abroad have not changed.
+
+61
+00:03:33,621 --> 00:03:35,100
+So what do we not know?
+
+62
+00:03:35,100 --> 00:03:40,354
+Whether trading will move to the new hours in a big way, or stay where it is
+
+63
+00:03:40,354 --> 00:03:41,268
+busiest:
+
+64
+00:03:41,268 --> 00:03:42,470
+the New York daytime.
+
+65
+00:03:42,470 --> 00:03:44,534
+For now, most trading still happens there.
+
+66
+00:03:44,534 --> 00:03:46,673
+{happy}To sum up:
+
+67
+00:03:46,673 --> 00:03:49,147
+Wall Street's clock has changed, but the crowd has not, at least not yet.
+
+68
+00:03:49,147 --> 00:03:55,236
+Asia can now trade American shares in its own working day, on a public exchange, but
+
+69
+00:03:55,236 --> 00:03:57,837
+with thinner trading and wider gaps.
+
+70
+00:03:57,837 --> 00:04:01,222
+{happy}Thanks for listening, and see you in the next episode!
+
