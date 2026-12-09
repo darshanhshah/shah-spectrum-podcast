@@ -1,10 +1,10 @@
 1
 00:00:00,135 --> 00:00:02,693
-{happy}Hello, and welcome to Shah Spectrum.
+Hello, and welcome to Shah Spectrum.
 
 2
 00:00:02,693 --> 00:00:07,167
-{happy}On Tuesday, Warren Buffett died, at the age of ninety-six.
+On Tuesday, Warren Buffett died, at the age of ninety-six.
 
 3
 00:00:07,167 --> 00:00:12,139
@@ -20,7 +20,7 @@ The answer is that most of the handover happened before he died.
 
 6
 00:00:17,876 --> 00:00:19,898
-{happy}Hi, I'm Mittal Shah.
+Hi, I'm Mittal Shah.
 
 7
 00:00:19,898 --> 00:00:20,585
@@ -28,7 +28,7 @@ Let's walk through it.
 
 8
 00:00:20,585 --> 00:00:21,324
-{fluent}First, the facts.
+First, the facts.
 
 9
 00:00:21,324 --> 00:00:27,132
@@ -228,7 +228,7 @@ That is a view, not a promise.
 
 58
 00:03:11,306 --> 00:03:12,493
-{happy}To sum up:
+To sum up:
 
 59
 00:03:12,493 --> 00:03:17,986
@@ -244,7 +244,7 @@ The open question is how Berkshire's cash and votes are used from here.
 
 62
 00:03:26,105 --> 00:03:30,536
-{happy}Most figures here come from news reports, not Berkshire's own filings, so
+Most figures here come from news reports, not Berkshire's own filings, so
 
 63
 00:03:30,536 --> 00:03:32,425
@@ -256,5 +256,5 @@ This is news and explanation, not investment advice.
 
 65
 00:03:36,805 --> 00:03:40,090
-{happy}Thanks for listening, and see you in the next episode!
+Thanks for listening, and see you in the next episode!
 

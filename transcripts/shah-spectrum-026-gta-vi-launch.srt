@@ -1,6 +1,6 @@
 1
 00:00:00,139 --> 00:00:02,731
-{happy}Hello, and welcome to Shah Spectrum.
+Hello, and welcome to Shah Spectrum.
 
 2
 00:00:02,731 --> 00:00:04,859
@@ -12,7 +12,7 @@ If you're back again, it's lovely to have you with us once more.
 
 4
 00:00:09,049 --> 00:00:15,048
-{happy}What happens to a company when one very big product lands in the middle of
+What happens to a company when one very big product lands in the middle of
 
 5
 00:00:15,048 --> 00:00:15,648
@@ -28,7 +28,7 @@ behind it has just given us its numbers.
 
 8
 00:00:24,619 --> 00:00:25,370
-{happy}I'm Mittal Shah.
+I'm Mittal Shah.
 
 9
 00:00:25,370 --> 00:00:28,336
@@ -36,7 +36,7 @@ Let's look at the numbers behind a video game.
 
 10
 00:00:28,336 --> 00:00:30,327
-{fluent}First, what happened.
+First, what happened.
 
 11
 00:00:30,327 --> 00:00:34,590
@@ -240,7 +240,7 @@ The company's own figures will arrive when the company next reports its results.
 
 61
 00:03:25,123 --> 00:03:26,244
-{happy}To sum up:
+To sum up:
 
 62
 00:03:26,244 --> 00:03:32,325
@@ -264,7 +264,7 @@ coincides with the launch!
 
 67
 00:03:44,582 --> 00:03:48,434
-{happy}This is news and explanation, not investment advice.
+This is news and explanation, not investment advice.
 
 68
 00:03:48,434 --> 00:03:51,682

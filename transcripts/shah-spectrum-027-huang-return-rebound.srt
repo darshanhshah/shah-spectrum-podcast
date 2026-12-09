@@ -1,6 +1,6 @@
 1
 00:00:00,130 --> 00:00:02,692
-{happy}Hello, and welcome to Shah Spectrum.
+Hello, and welcome to Shah Spectrum.
 
 2
 00:00:02,692 --> 00:00:04,753
@@ -12,7 +12,7 @@ If you're back again, it's good to have you with us.
 
 4
 00:00:07,908 --> 00:00:11,825
-{happy}What can one announcement do to a stock market?
+What can one announcement do to a stock market?
 
 5
 00:00:11,825 --> 00:00:18,652
@@ -32,7 +32,7 @@ So did it fix anything?
 
 9
 00:00:26,854 --> 00:00:28,064
-{happy}I'm Mittal Shah.
+I'm Mittal Shah.
 
 10
 00:00:28,064 --> 00:00:30,956
@@ -40,7 +40,7 @@ Stay with me, and we'll separate what changed from what didn't.
 
 11
 00:00:30,956 --> 00:00:33,550
-{fluent}First, what happened.
+First, what happened.
 
 12
 00:00:33,550 --> 00:00:38,415
@@ -252,7 +252,7 @@ And one day's rally does not tell us what comes next.
 
 64
 00:03:36,774 --> 00:03:37,853
-{happy}To sum up:
+To sum up:
 
 65
 00:03:37,853 --> 00:03:43,440
@@ -264,7 +264,7 @@ It did not settle whether AI spending will pay off.
 
 67
 00:03:46,846 --> 00:03:50,377
-{happy}This is news and explanation, not investment advice.
+This is news and explanation, not investment advice.
 
 68
 00:03:50,377 --> 00:03:53,384

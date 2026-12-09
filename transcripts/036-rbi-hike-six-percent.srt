@@ -1,6 +1,6 @@
 1
 00:00:00,140 --> 00:00:02,796
-{happy}Hello, and welcome to Shah Spectrum.
+Hello, and welcome to Shah Spectrum.
 
 2
 00:00:02,796 --> 00:00:04,906
@@ -12,7 +12,7 @@ If you're back again, it's lovely to have you with us.
 
 4
 00:00:08,454 --> 00:00:15,100
-{happy}India's economy grew seven point nine per cent in the July to September
+India's economy grew seven point nine per cent in the July to September
 
 5
 00:00:15,100 --> 00:00:17,134
@@ -28,7 +28,7 @@ usual step?
 
 8
 00:00:23,419 --> 00:00:24,607
-{happy}I'm Mittal Shah.
+I'm Mittal Shah.
 
 9
 00:00:24,607 --> 00:00:29,500
@@ -36,7 +36,7 @@ Grab a cup of chai, and let's work out what the Reserve Bank is worried about.
 
 10
 00:00:29,500 --> 00:00:30,970
-{fluent}First, what happened.
+First, what happened.
 
 11
 00:00:30,970 --> 00:00:36,589
@@ -308,7 +308,7 @@ How fast banks pass on the rise will also vary.
 
 78
 00:04:15,028 --> 00:04:16,486
-{happy}To sum up:
+To sum up:
 
 79
 00:04:16,486 --> 00:04:20,674
@@ -332,7 +332,7 @@ Indian bonds.
 
 84
 00:04:30,787 --> 00:04:36,660
-{happy}Before you go, we covered how the Reserve Bank squeezed cash in the banks on
+Before you go, we covered how the Reserve Bank squeezed cash in the banks on
 
 85
 00:04:36,660 --> 00:04:41,155
@@ -352,5 +352,5 @@ The links are in the description.
 
 89
 00:04:51,866 --> 00:04:55,294
-{happy}Thanks for listening, and see you in the next episode!
+Thanks for listening, and see you in the next episode!
 

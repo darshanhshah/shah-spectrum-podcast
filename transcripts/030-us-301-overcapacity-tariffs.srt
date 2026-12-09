@@ -1,6 +1,6 @@
 1
 00:00:00,136 --> 00:00:02,556
-{happy}Hello, and welcome to Shah Spectrum.
+Hello, and welcome to Shah Spectrum.
 
 2
 00:00:02,556 --> 00:00:04,533
@@ -12,7 +12,7 @@ If you're back again, it's lovely to have you with us.
 
 4
 00:00:07,637 --> 00:00:12,129
-{happy}The United States has proposed two duty rates for Indian goods.
+The United States has proposed two duty rates for Indian goods.
 
 5
 00:00:12,129 --> 00:00:14,758
@@ -28,7 +28,7 @@ So what decides which one India pays, and how does that compare with its rivals?
 
 8
 00:00:22,130 --> 00:00:23,011
-{happy}Hi, I'm Mittal Shah.
+Hi, I'm Mittal Shah.
 
 9
 00:00:23,011 --> 00:00:25,396
@@ -36,7 +36,7 @@ Let's take it one piece at a time.
 
 10
 00:00:25,396 --> 00:00:26,649
-{fluent}First, what happened.
+First, what happened.
 
 11
 00:00:26,649 --> 00:00:32,824
@@ -244,7 +244,7 @@ give no India-specific reasoning.
 
 62
 00:03:32,251 --> 00:03:33,255
-{happy}To sum up:
+To sum up:
 
 63
 00:03:33,255 --> 00:03:38,401
@@ -264,7 +264,7 @@ next to its rivals.
 
 67
 00:03:49,471 --> 00:03:54,258
-{happy}Before you go, we covered the trade deal itself in episode twenty-three,
+Before you go, we covered the trade deal itself in episode twenty-three,
 
 68
 00:03:54,258 --> 00:03:56,145
@@ -280,5 +280,5 @@ The link is in the description.
 
 71
 00:04:01,742 --> 00:04:04,642
-{happy}Thanks for listening, and see you in the next episode!
+Thanks for listening, and see you in the next episode!
 
