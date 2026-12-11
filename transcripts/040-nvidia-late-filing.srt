@@ -1,0 +1,328 @@
+1
+00:00:00,138 --> 00:00:02,712
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,712 --> 00:00:04,705
+If you're new here, welcome.
+
+3
+00:00:04,705 --> 00:00:08,666
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:08,666 --> 00:00:13,108
+{fluent}Nvidia, the company whose chips power much of the world's artificial
+
+5
+00:00:13,108 --> 00:00:16,358
+intelligence, missed a deadline last week.
+
+6
+00:00:16,358 --> 00:00:21,009
+On Wednesday, five days late, it finally filed the report it owed.
+
+7
+00:00:21,009 --> 00:00:25,163
+And inside were words you rarely see in a company's report:
+
+8
+00:00:25,163 --> 00:00:29,719
+grand jury subpoena, material weakness, possible export fines.
+
+9
+00:00:29,719 --> 00:00:30,605
+I'm Mittal Shah.
+
+10
+00:00:30,605 --> 00:00:34,658
+Let's go through that filing word by word, and see what each one really means.
+
+11
+00:00:35,091 --> 00:00:36,534
+First, what happened.
+
+12
+00:00:36,534 --> 00:00:42,077
+Every three months, American listed companies must file a detailed report with the
+
+13
+00:00:42,077 --> 00:00:47,685
+Securities and Exchange Commission, the SEC, which is America's market regulator.
+
+14
+00:00:47,685 --> 00:00:52,874
+Nvidia told the SEC on the fourth of December that its report would be late.
+
+15
+00:00:52,874 --> 00:00:57,461
+That was its first late quarterly report since two thousand and six.
+
+16
+00:00:57,461 --> 00:01:00,714
+The report finally arrived on Wednesday, the ninth.
+
+17
+00:01:01,123 --> 00:01:03,410
+Start with the most serious-sounding words.
+
+18
+00:01:03,410 --> 00:01:05,147
+A grand jury subpoena.
+
+19
+00:01:05,147 --> 00:01:08,571
+A subpoena is a legal order to hand over documents.
+
+20
+00:01:08,571 --> 00:01:14,073
+A grand jury is a group of citizens that decides whether prosecutors have enough to
+
+21
+00:01:14,073 --> 00:01:15,343
+bring criminal charges.
+
+22
+00:01:15,343 --> 00:01:21,514
+So a subpoena from a grand jury means investigators are gathering evidence.
+
+23
+00:01:21,514 --> 00:01:22,923
+It is not a charge.
+
+24
+00:01:22,923 --> 00:01:28,251
+Nvidia says federal prosecutors in Northern California served it with one in
+
+25
+00:01:28,251 --> 00:01:34,357
+December last year, almost a year ago, seeking information about a company called
+
+26
+00:01:34,357 --> 00:01:35,073
+Megaspeed.
+
+27
+00:01:35,073 --> 00:01:39,605
+Megaspeed is a data-centre company based in Singapore.
+
+28
+00:01:39,605 --> 00:01:43,420
+Nvidia says it has handed over documents and is cooperating.
+
+29
+00:01:43,817 --> 00:01:45,579
+Next, who else is looking.
+
+30
+00:01:45,579 --> 00:01:51,274
+The filing lists investigations by the SEC, the Justice Department, the Commerce
+
+31
+00:01:51,274 --> 00:01:54,900
+Department, which enforces export rules, and several American states.
+
+32
+00:01:54,900 --> 00:02:00,558
+They cover Megaspeed, whether export rules were followed, chief executive Jensen
+
+33
+00:02:00,558 --> 00:02:05,163
+Huang's relationships and actions, and the board's decisions about him.
+
+34
+00:02:05,581 --> 00:02:06,906
+Then, material weakness.
+
+35
+00:02:06,906 --> 00:02:11,957
+Every listed company has internal checks that are meant to catch serious mistakes
+
+36
+00:02:11,957 --> 00:02:14,011
+before they reach investors.
+
+37
+00:02:14,011 --> 00:02:19,145
+A material weakness means those checks have a gap big enough to matter.
+
+38
+00:02:19,145 --> 00:02:22,027
+Nvidia says it has more than one.
+
+39
+00:02:22,027 --> 00:02:27,508
+In its own words, senior management "failed to set an appropriate tone at the top."
+
+40
+00:02:27,508 --> 00:02:32,921
+Senior managers did not report their relationships as the company's code of conduct
+
+41
+00:02:32,921 --> 00:02:33,597
+requires.
+
+42
+00:02:33,597 --> 00:02:38,559
+And complaints to the internal tip line were not passed up to the right people.
+
+43
+00:02:38,559 --> 00:02:43,589
+Nvidia also says none of this changed its past financial results, so it is not
+
+44
+00:02:43,589 --> 00:02:44,383
+restating them.
+
+45
+00:02:44,730 --> 00:02:45,584
+The fourth phrase:
+
+46
+00:02:45,584 --> 00:02:47,317
+possible export fines.
+
+47
+00:02:47,317 --> 00:02:52,344
+America controls where some advanced chips can be sent, and to whom.
+
+48
+00:02:52,344 --> 00:02:57,007
+Nvidia is reviewing some shipments of these controlled products involving one
+
+49
+00:02:57,007 --> 00:02:58,532
+unnamed customer in Taiwan.
+
+50
+00:02:58,532 --> 00:03:04,771
+It says fines are "reasonably possible and could be material", but it cannot yet say
+
+51
+00:03:04,771 --> 00:03:05,510
+how large.
+
+52
+00:03:05,510 --> 00:03:09,814
+If it finds rules were broken, it says it will report itself.
+
+53
+00:03:10,176 --> 00:03:12,132
+And there were consequences at the top.
+
+54
+00:03:12,132 --> 00:03:18,476
+In a separate filing the same day, Huang's base salary was cut to one dollar, with
+
+55
+00:03:18,476 --> 00:03:22,529
+no cash bonus plan through Nvidia's twenty twenty-eight financial year.
+
+56
+00:03:22,529 --> 00:03:27,293
+Shareholders have also filed eight lawsuits since early November.
+
+57
+00:03:27,710 --> 00:03:33,569
+Then, on Thursday, Huang was due to appear before the intelligence committee of the
+
+58
+00:03:33,569 --> 00:03:37,177
+House of Representatives in Washington, behind closed doors.
+
+59
+00:03:37,177 --> 00:03:40,785
+The session was classified, so what was said inside is not public.
+
+60
+00:03:41,152 --> 00:03:43,585
+Why does it matter beyond one company?
+
+61
+00:03:43,585 --> 00:03:48,891
+Nvidia sits at the centre of the world's spending on artificial intelligence, so
+
+62
+00:03:48,891 --> 00:03:53,217
+questions about the company can matter well beyond its own shareholders.
+
+63
+00:03:53,217 --> 00:03:57,839
+Separately, its shares are now far below their high earlier this year.
+
+64
+00:03:58,239 --> 00:03:59,605
+So what do we not know?
+
+65
+00:03:59,605 --> 00:04:05,138
+Whether any of the investigations will lead to charges or fines, or none at all.
+
+66
+00:04:05,138 --> 00:04:08,313
+How big any export fine could be.
+
+67
+00:04:08,313 --> 00:04:13,036
+How long the fixes to its internal checks will take; Nvidia gave no date.
+
+68
+00:04:13,036 --> 00:04:15,757
+And what the committee heard on Thursday.
+
+69
+00:04:15,757 --> 00:04:16,654
+To sum up:
+
+70
+00:04:16,654 --> 00:04:19,033
+until this week, much of this story was reports and claims.
+
+71
+00:04:19,033 --> 00:04:21,929
+Now Nvidia has put it in writing:
+
+72
+00:04:21,929 --> 00:04:27,191
+several investigations, gaps in its checks, including at the very top, and possible
+
+73
+00:04:27,191 --> 00:04:27,791
+fines.
+
+74
+00:04:27,614 --> 00:04:29,682
+None of that is a finding of wrongdoing.
+
+75
+00:04:29,682 --> 00:04:33,670
+But it is all now on the record, in the company's own words.
+
+76
+00:04:33,670 --> 00:04:37,185
+Nvidia is a listed company, so a quick note:
+
+77
+00:04:37,185 --> 00:04:40,856
+this is news and explanation, not investment advice.
+
+78
+00:04:40,856 --> 00:04:46,205
+Before you go, we covered earlier parts of this story on the twenty-fourth of
+
+79
+00:04:46,205 --> 00:04:50,908
+November, in "Nvidia reinstates its CEO and Wall Street rebounds", and on the
+
+80
+00:04:50,908 --> 00:04:55,099
+sixteenth of November, in "Nvidia reports results days after its CEO resigned".
+
+81
+00:04:55,099 --> 00:04:57,351
+Both links are in the description.
+
+82
+00:04:57,351 --> 00:05:00,407
+Thanks for listening, and see you in the next episode.
+
