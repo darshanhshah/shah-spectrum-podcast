@@ -1,6 +1,6 @@
 1
 00:00:00,173 --> 00:00:04,737
-{happy}Hello, and a very warm welcome to Shah Spectrum.
+Hello, and a very warm welcome to Shah Spectrum.
 
 2
 00:00:04,737 --> 00:00:05,678
@@ -36,7 +36,7 @@ make sense.
 
 10
 00:00:31,707 --> 00:00:33,627
-{fluent}First, what happened.
+First, what happened.
 
 11
 00:00:33,627 --> 00:00:39,247
@@ -260,5 +260,5 @@ The links are in the description.
 
 66
 00:03:51,449 --> 00:03:55,102
-{happy}Thanks for listening, and see you in the next episode!
+Thanks for listening, and see you in the next episode!
 
