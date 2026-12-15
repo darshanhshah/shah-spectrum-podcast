@@ -1,0 +1,364 @@
+1
+00:00:00,142 --> 00:00:02,763
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,763 --> 00:00:04,823
+If you're new here, welcome.
+
+3
+00:00:04,823 --> 00:00:09,068
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:09,068 --> 00:00:14,315
+{fluent}Two years ago, Canada and India were expelling each other's diplomats.
+
+5
+00:00:14,315 --> 00:00:19,225
+On the twelfth of December, their prime ministers stood side by side in Ottawa and
+
+6
+00:00:19,225 --> 00:00:21,290
+announced a trade deal.
+
+7
+00:00:21,290 --> 00:00:25,984
+So what does the deal actually do, and how did two countries get from a freeze to a
+
+8
+00:00:25,984 --> 00:00:26,584
+handshake?
+
+9
+00:00:26,552 --> 00:00:27,310
+I'm Mittal Shah.
+
+10
+00:00:27,310 --> 00:00:31,172
+Let's walk through it, from what was agreed to what still has to happen.
+
+11
+00:00:31,528 --> 00:00:32,393
+First, what happened.
+
+12
+00:00:32,393 --> 00:00:37,413
+On Saturday, the twelfth of December, Canada's Prime Minister Mark Carney and
+
+13
+00:00:37,413 --> 00:00:42,967
+India's Prime Minister Narendra Modi announced that talks on a free trade agreement
+
+14
+00:00:42,967 --> 00:00:44,168
+had concluded.
+
+15
+00:00:44,168 --> 00:00:49,463
+Under the deal, tariffs on more than ninety-five per cent of trade between the two
+
+16
+00:00:49,463 --> 00:00:52,452
+countries would be cut or removed.
+
+17
+00:00:52,452 --> 00:00:55,060
+A tariff is a tax charged on imported goods.
+
+18
+00:00:55,060 --> 00:00:58,671
+Removing it makes those goods cheaper to sell across the border.
+
+19
+00:00:59,027 --> 00:01:03,641
+The two countries traded about thirty billion Canadian dollars of goods and services
+
+20
+00:01:03,641 --> 00:01:05,752
+in twenty twenty-five.
+
+21
+00:01:05,752 --> 00:01:11,926
+The goal is to more than double that, to seventy billion Canadian dollars by twenty
+
+22
+00:01:11,926 --> 00:01:12,526
+thirty.
+
+23
+00:01:12,434 --> 00:01:14,583
+That is roughly forty-nine billion US dollars.
+
+24
+00:01:14,988 --> 00:01:16,907
+Now, an important word:
+
+25
+00:01:16,907 --> 00:01:17,507
+concluded.
+
+26
+00:01:17,452 --> 00:01:20,178
+Concluded means the negotiators have agreed the terms.
+
+27
+00:01:20,178 --> 00:01:21,995
+It does not mean the deal is in force.
+
+28
+00:01:21,995 --> 00:01:25,754
+The two governments plan to sign it in twenty twenty-seven.
+
+29
+00:01:25,754 --> 00:01:31,169
+In Canada, it then needs Parliament's approval, with a law expected in the coming
+
+30
+00:01:31,169 --> 00:01:31,769
+months.
+
+31
+00:01:31,395 --> 00:01:36,210
+And the full text has not been published yet, so we do not know the exact tariff
+
+32
+00:01:36,210 --> 00:01:37,567
+cuts product by product.
+
+33
+00:01:38,050 --> 00:01:40,276
+So what does each side get?
+
+34
+00:01:40,276 --> 00:01:42,085
+Carney gave one example:
+
+35
+00:01:42,085 --> 00:01:47,843
+potash, a mineral used in fertiliser, which India imports in large amounts.
+
+36
+00:01:47,843 --> 00:01:52,682
+He said India's tariff on Canadian potash would fall from over eight per cent to
+
+37
+00:01:52,682 --> 00:01:53,282
+zero.
+
+38
+00:01:53,143 --> 00:01:57,779
+Canadian makers of farm machinery would also get tariff-free access.
+
+39
+00:01:57,779 --> 00:02:02,870
+For Indian exporters, the sectors expected to gain include medicines, textiles, gems
+
+40
+00:02:02,870 --> 00:02:05,783
+and jewellery, and engineering goods.
+
+41
+00:02:05,783 --> 00:02:10,764
+And Indian shoppers could see some effect on the price of pulses, such as lentils,
+
+42
+00:02:10,764 --> 00:02:12,639
+which Canada sells to India.
+
+43
+00:02:12,639 --> 00:02:17,971
+Modi also named energy, critical minerals, such as the metals used in batteries, and
+
+44
+00:02:17,971 --> 00:02:21,338
+artificial intelligence as areas to work on.
+
+45
+00:02:21,777 --> 00:02:23,668
+Why does Canada want this?
+
+46
+00:02:23,668 --> 00:02:25,536
+One number explains it.
+
+47
+00:02:25,536 --> 00:02:31,426
+In twenty twenty-four, about seventy per cent of Canada's exports went to the United
+
+48
+00:02:31,426 --> 00:02:32,026
+States.
+
+49
+00:02:31,786 --> 00:02:34,846
+That leaves Canada leaning heavily on one customer.
+
+50
+00:02:34,846 --> 00:02:40,266
+Carney wants to double Canada's exports to countries other than the US by twenty
+
+51
+00:02:40,266 --> 00:02:41,207
+thirty-five.
+
+52
+00:02:41,207 --> 00:02:44,502
+India is one large market he is turning to.
+
+53
+00:02:44,946 --> 00:02:45,737
+And India?
+
+54
+00:02:45,737 --> 00:02:49,169
+It faces American tariff pressure too.
+
+55
+00:02:49,169 --> 00:02:53,360
+A deal with another rich economy gives it one more market to sell to.
+
+56
+00:02:53,734 --> 00:02:55,070
+Now, the harder part:
+
+57
+00:02:55,070 --> 00:02:56,589
+how did they get here?
+
+58
+00:02:56,589 --> 00:03:01,834
+In twenty twenty-three, Hardeep Singh Nijjar, a Sikh separatist leader, was killed
+
+59
+00:03:01,834 --> 00:03:03,241
+in British Columbia.
+
+60
+00:03:03,241 --> 00:03:09,245
+Canada's then prime minister, Justin Trudeau, said there were credible allegations
+
+61
+00:03:09,245 --> 00:03:11,508
+of links to Indian government agents.
+
+62
+00:03:11,508 --> 00:03:13,613
+India rejected the allegation.
+
+63
+00:03:13,613 --> 00:03:18,251
+In October twenty twenty-four, each country expelled six diplomats.
+
+64
+00:03:18,251 --> 00:03:21,617
+Four men have been charged with murder in Canada.
+
+65
+00:03:21,617 --> 00:03:26,318
+Charges are not a finding of guilt, and the case is still before the courts.
+
+66
+00:03:26,677 --> 00:03:27,962
+The thaw came step by step.
+
+67
+00:03:27,962 --> 00:03:31,266
+Trade talks were relaunched in November twenty twenty-five.
+
+68
+00:03:31,266 --> 00:03:33,258
+Diplomats returned to their posts.
+
+69
+00:03:33,258 --> 00:03:38,925
+In March twenty twenty-six, Carney visited India, and a Canadian company agreed to
+
+70
+00:03:38,925 --> 00:03:42,245
+supply uranium to India for its nuclear power plants.
+
+71
+00:03:42,245 --> 00:03:49,034
+In all, there were six rounds of talks, the last one in the first week of December.
+
+72
+00:03:49,034 --> 00:03:53,242
+And alongside the trade deal, the two countries signed agreements on defence, energy
+
+73
+00:03:53,242 --> 00:03:59,253
+and security, including a joint task force against organised crime, drug trafficking
+
+74
+00:03:59,253 --> 00:04:00,595
+and cyber threats.
+
+75
+00:04:01,068 --> 00:04:02,057
+So what don't we know?
+
+76
+00:04:02,057 --> 00:04:03,548
+The fine print:
+
+77
+00:04:03,548 --> 00:04:05,510
+which goods are left out, and how fast tariffs fall.
+
+78
+00:04:05,510 --> 00:04:08,975
+Whether the deal is signed on time in twenty twenty-seven.
+
+79
+00:04:08,975 --> 00:04:11,344
+And whether the old tensions return.
+
+80
+00:04:11,344 --> 00:04:12,379
+To sum up:
+
+81
+00:04:12,379 --> 00:04:17,380
+Canada and India have agreed the terms of a trade deal that would cut tariffs on
+
+82
+00:04:17,380 --> 00:04:19,337
+almost all the trade between them.
+
+83
+00:04:19,337 --> 00:04:21,106
+It is not in force yet.
+
+84
+00:04:21,106 --> 00:04:25,317
+And it is a bet by both countries on trading less through America, built on a
+
+85
+00:04:25,317 --> 00:04:28,591
+relationship that was frozen two years ago.
+
+86
+00:04:28,591 --> 00:04:34,637
+Before you go, we looked at America's proposed tariffs on Indian goods on the
+
+87
+00:04:34,637 --> 00:04:39,922
+thirtieth of November, in "The US proposes tariffs of up to twenty-five per cent on
+
+88
+00:04:39,922 --> 00:04:41,079
+Indian goods:
+
+89
+00:04:41,079 --> 00:04:43,563
+what decides twenty-five or seventeen per cent".
+
+90
+00:04:43,563 --> 00:04:45,543
+The link is in the description.
+
+91
+00:04:45,543 --> 00:04:48,707
+Thanks for listening, and see you in the next episode.
+
