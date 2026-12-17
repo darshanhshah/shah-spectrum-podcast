@@ -1,0 +1,320 @@
+1
+00:00:00,124 --> 00:00:02,456
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,456 --> 00:00:05,566
+If you're new here, welcome.
+
+3
+00:00:05,566 --> 00:00:08,420
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:08,420 --> 00:00:12,787
+{fluent}On Tuesday, the fifteenth of December, the leaders of the world's two
+
+5
+00:00:12,787 --> 00:00:15,889
+biggest economies sat down to dinner near Miami.
+
+6
+00:00:15,889 --> 00:00:19,655
+Donald Trump and Xi Jinping talked for about two and a half hours.
+
+7
+00:00:19,655 --> 00:00:23,581
+Afterwards, neither man gave a public account of the talks.
+
+8
+00:00:23,581 --> 00:00:28,676
+So what came out of it, and why does a date in January matter so much?
+
+9
+00:00:29,157 --> 00:00:30,399
+I'm Mittal Shah.
+
+10
+00:00:30,399 --> 00:00:33,569
+Let's go through what we know, what each side is saying, and what is still missing.
+
+11
+00:00:34,027 --> 00:00:35,540
+First, the setting.
+
+12
+00:00:35,540 --> 00:00:40,304
+The dinner came at the end of the G20 summit, held at Trump's golf resort at Doral,
+
+13
+00:00:40,304 --> 00:00:41,305
+in Florida.
+
+14
+00:00:41,305 --> 00:00:46,208
+The G20, or Group of Twenty, is a club of the world's biggest economies.
+
+15
+00:00:46,208 --> 00:00:51,069
+This was the fourth time Trump and Xi had met in twenty twenty-six, after Beijing in
+
+16
+00:00:51,069 --> 00:00:54,405
+May, Washington in September and Shenzhen in November.
+
+17
+00:00:54,826 --> 00:00:55,961
+Now, what was said.
+
+18
+00:00:55,961 --> 00:00:59,998
+So far, the only detailed account comes from China.
+
+19
+00:00:59,998 --> 00:01:04,811
+China's official account said that the two sides "agreed to cooperate in the chip
+
+20
+00:01:04,811 --> 00:01:08,577
+sector to achieve mutual benefit and a win-win outcome".
+
+21
+00:01:08,577 --> 00:01:14,137
+It said Trump told Xi that American policy on Taiwan has not changed, and that the
+
+22
+00:01:14,137 --> 00:01:19,227
+United States "does not support the ideas or actions" of Taiwan's leader.
+
+23
+00:01:19,227 --> 00:01:23,495
+The White House had not released its own account of the dinner.
+
+24
+00:01:23,495 --> 00:01:28,668
+One analyst said the wording sounded more like diplomatic language than a reflection
+
+25
+00:01:28,668 --> 00:01:29,538
+of reality.
+
+26
+00:01:29,918 --> 00:01:31,440
+Why do chips matter so much?
+
+27
+00:01:31,440 --> 00:01:35,842
+Advanced computer chips power artificial intelligence.
+
+28
+00:01:35,842 --> 00:01:41,842
+America limits which ones can be sold to China, and says this is for national
+
+29
+00:01:41,842 --> 00:01:42,872
+security.
+
+30
+00:01:42,872 --> 00:01:48,221
+The most powerful still cannot be sold there, though Trump has allowed sales of a
+
+31
+00:01:48,221 --> 00:01:50,557
+less powerful model to approved buyers.
+
+32
+00:01:50,557 --> 00:01:55,718
+At the same time, members of Congress are pushing to make those limits tighter.
+
+33
+00:01:55,718 --> 00:01:59,817
+So a promise to "cooperate" on chips raises an obvious question:
+
+34
+00:01:59,817 --> 00:02:01,648
+cooperate on what, exactly?
+
+35
+00:02:01,648 --> 00:02:03,811
+The account did not say.
+
+36
+00:02:04,285 --> 00:02:05,971
+Now to the date that matters most:
+
+37
+00:02:05,971 --> 00:02:08,293
+the tenth of January.
+
+38
+00:02:08,293 --> 00:02:11,618
+That is when a trade truce between the two countries runs out.
+
+39
+00:02:11,618 --> 00:02:16,814
+A truce here means both sides agreed to pause some of their weapons in a trade war.
+
+40
+00:02:16,814 --> 00:02:19,100
+A tariff is a tax on imported goods.
+
+41
+00:02:19,100 --> 00:02:25,970
+In twenty twenty-five, American tariffs on Chinese goods reached as high as one
+
+42
+00:02:25,970 --> 00:02:27,659
+hundred and forty-five per cent.
+
+43
+00:02:27,659 --> 00:02:30,531
+Under the truce, both sides paused some measures.
+
+44
+00:02:30,531 --> 00:02:37,052
+America paused a rule that would have widened its export limits to more companies.
+
+45
+00:02:37,052 --> 00:02:42,921
+China paused an extra twenty-four per cent tariff on American goods, and the export
+
+46
+00:02:42,921 --> 00:02:47,346
+controls it announced in October twenty twenty-five on rare earths.
+
+47
+00:02:47,346 --> 00:02:53,445
+Rare earths are metals used in everything from phone speakers to electric cars, and
+
+48
+00:02:53,445 --> 00:02:56,579
+China dominates their mining and processing.
+
+49
+00:02:56,922 --> 00:02:58,424
+Was the truce extended at dinner?
+
+50
+00:02:58,424 --> 00:02:59,626
+No extension was announced.
+
+51
+00:02:59,626 --> 00:03:02,952
+Before the summit, Trump told reporters:
+
+52
+00:03:02,952 --> 00:03:04,099
+"We'll extend it".
+
+53
+00:03:04,099 --> 00:03:10,020
+America's trade representative, Jamieson Greer, has said he expects a renewal,
+
+54
+00:03:10,020 --> 00:03:14,662
+though probably a shorter one, and that there is still time to reach an
+
+55
+00:03:14,662 --> 00:03:16,719
+understanding before the tenth.
+
+56
+00:03:16,719 --> 00:03:20,482
+But China's account of the dinner did not mention the truce at all.
+
+57
+00:03:20,482 --> 00:03:22,400
+And nothing is in writing yet.
+
+58
+00:03:22,803 --> 00:03:27,502
+At his closing news conference that day, Trump said that China had ordered two
+
+59
+00:03:27,502 --> 00:03:31,694
+hundred and fifty Boeing planes and was buying more American soybeans.
+
+60
+00:03:31,694 --> 00:03:34,620
+China's account did not include those details.
+
+61
+00:03:35,002 --> 00:03:36,476
+Is there an India link?
+
+62
+00:03:36,476 --> 00:03:37,395
+Possibly.
+
+63
+00:03:37,395 --> 00:03:43,502
+If the truce lapses and trade measures return, companies may move more production
+
+64
+00:03:43,502 --> 00:03:47,806
+out of China, and India is one of the places that hopes to gain.
+
+65
+00:03:47,806 --> 00:03:50,928
+But a new trade fight could also slow global trade.
+
+66
+00:03:50,928 --> 00:03:56,124
+On India's own deal with America, Greer said the interim deal has not been formally
+
+67
+00:03:56,124 --> 00:03:56,724
+signed yet.
+
+68
+00:03:56,945 --> 00:03:58,327
+Here is what we do not know.
+
+69
+00:03:58,327 --> 00:04:00,617
+What exactly was agreed on chips.
+
+70
+00:04:00,617 --> 00:04:03,858
+Whether the truce is extended, and for how long.
+
+71
+00:04:03,858 --> 00:04:07,691
+And when the White House will give its own account.
+
+72
+00:04:07,691 --> 00:04:08,390
+To sum up:
+
+73
+00:04:08,390 --> 00:04:12,968
+a long dinner, a warm account from Beijing, and no full account yet from Washington.
+
+74
+00:04:12,968 --> 00:04:18,228
+The date to watch is the tenth of January, when the truce runs out unless both sides
+
+75
+00:04:18,228 --> 00:04:20,260
+agree an extension in writing.
+
+76
+00:04:20,260 --> 00:04:26,360
+Before you go, we covered Nvidia's possible fines over chip exports on the eleventh
+
+77
+00:04:26,360 --> 00:04:30,418
+of December, in "Nvidia's late filing, word by word:
+
+78
+00:04:30,418 --> 00:04:32,621
+a subpoena, weak checks and possible fines".
+
+79
+00:04:32,621 --> 00:04:34,781
+The link is in the description.
+
+80
+00:04:34,781 --> 00:04:37,979
+Thanks for listening, and see you in the next episode.
+
