@@ -1,6 +1,6 @@
 1
 00:00:00,133 --> 00:00:03,250
-{fluent}Hello, and a very warm welcome to Shah Spectrum.
+Hello, and a very warm welcome to Shah Spectrum.
 
 2
 00:00:03,250 --> 00:00:05,390

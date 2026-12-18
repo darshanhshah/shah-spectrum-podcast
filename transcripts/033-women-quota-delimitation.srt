@@ -1,6 +1,6 @@
 1
 00:00:00,141 --> 00:00:02,719
-{happy}Hello, and welcome to Shah Spectrum.
+Hello, and welcome to Shah Spectrum.
 
 2
 00:00:02,719 --> 00:00:04,708
@@ -12,7 +12,7 @@ If you're back again, it's lovely to have you with us.
 
 4
 00:00:08,890 --> 00:00:13,659
-{happy}On Tuesday, India's Lok Sabha, the lower house of Parliament, passed a bill
+On Tuesday, India's Lok Sabha, the lower house of Parliament, passed a bill
 
 5
 00:00:13,659 --> 00:00:16,452
@@ -32,7 +32,7 @@ So why is a women's quota tied to a map?
 
 9
 00:00:26,149 --> 00:00:27,414
-{happy}I'm Mittal Shah.
+I'm Mittal Shah.
 
 10
 00:00:27,414 --> 00:00:30,012
@@ -40,7 +40,7 @@ Let's look at what is going on underneath.
 
 11
 00:00:30,012 --> 00:00:31,467
-{fluent}First, what happened.
+First, what happened.
 
 12
 00:00:31,467 --> 00:00:35,222
@@ -256,7 +256,7 @@ One report calls that achievable, but far from guaranteed.
 
 65
 00:03:42,312 --> 00:03:44,139
-{happy}To sum up:
+To sum up:
 
 66
 00:03:44,139 --> 00:03:48,216
@@ -280,9 +280,9 @@ Whether it works depends on the next votes, and on the redrawing that follows.
 
 71
 00:04:03,525 --> 00:04:08,827
-{happy}This is news and explanation, not investment advice or a political view.
+This is news and explanation, not investment advice or a political view.
 
 72
 00:04:08,827 --> 00:04:11,986
-{happy}Thanks for listening, and see you in the next episode!
+Thanks for listening, and see you in the next episode!
 

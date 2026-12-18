@@ -5,7 +5,7 @@ Timing: the voice text has known pause markers <#s#>. Speech time = audio length
 then each cue boundary snaps to the nearest real silence found by ffmpeg (within 0.7 s). Cues are sentence level, readable length."""
 import sys, re, subprocess, argparse, os
 ap=argparse.ArgumentParser(); ap.add_argument('mp3'); ap.add_argument('txt'); ap.add_argument('--out'); a=ap.parse_args()
-raw=open(a.txt,encoding='utf-8').read()
+raw=re.sub(r'(?m)^\{(happy|fluent|neutral|calm|surprised|sad|angry|fearful|disgusted)\}\s*','',open(a.txt,encoding='utf-8').read())  # emotion tags are never shown in captions
 dur=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',a.mp3]).decode())
 # silences
 r=subprocess.run(['ffmpeg','-i',a.mp3,'-af','silencedetect=noise=-33dB:d=0.22','-f','null','-'],capture_output=True,text=True).stderr

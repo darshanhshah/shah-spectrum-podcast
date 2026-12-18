@@ -1,6 +1,6 @@
 1
 00:00:00,125 --> 00:00:02,514
-{happy}Hello, and welcome to Shah Spectrum.
+Hello, and welcome to Shah Spectrum.
 
 2
 00:00:02,514 --> 00:00:04,392
@@ -12,7 +12,7 @@ If you're back again, it's lovely to have you with us.
 
 4
 00:00:08,365 --> 00:00:15,360
-{happy}Over one weekend, Iran said it fired drones at a base in Bahrain, and that
+Over one weekend, Iran said it fired drones at a base in Bahrain, and that
 
 5
 00:00:15,360 --> 00:00:17,606
@@ -24,7 +24,7 @@ So what is actually confirmed, and what is only a claim?
 
 7
 00:00:21,065 --> 00:00:23,136
-{happy}Hi, I'm Mittal Shah.
+Hi, I'm Mittal Shah.
 
 8
 00:00:23,136 --> 00:00:26,475
@@ -32,7 +32,7 @@ Stay with me for a few minutes, and we'll separate the two.
 
 9
 00:00:26,475 --> 00:00:28,311
-{fluent}First, Bahrain.
+First, Bahrain.
 
 10
 00:00:28,311 --> 00:00:34,113
@@ -288,5 +288,5 @@ The links are in the description.
 
 73
 00:04:22,481 --> 00:04:25,702
-{happy}Thanks for listening, and see you in the next episode!
+Thanks for listening, and see you in the next episode!
 

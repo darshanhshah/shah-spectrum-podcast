@@ -1,6 +1,6 @@
 1
 00:00:00,173 --> 00:00:04,355
-{happy}Hello, and a very warm welcome to Shah Spectrum.
+Hello, and a very warm welcome to Shah Spectrum.
 
 2
 00:00:04,355 --> 00:00:05,204
@@ -36,7 +36,7 @@ Let's unpack what is really at stake.
 
 10
 00:00:29,529 --> 00:00:32,658
-{fluent}The United States is holding its midterm elections.
+The United States is holding its midterm elections.
 
 11
 00:00:32,658 --> 00:00:37,960
@@ -280,7 +280,7 @@ actually passes, or fails to pass.
 
 71
 00:03:51,915 --> 00:03:53,041
-{happy}To sum up:
+To sum up:
 
 72
 00:03:53,041 --> 00:03:56,440
