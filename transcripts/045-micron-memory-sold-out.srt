@@ -1,0 +1,336 @@
+1
+00:00:00,127 --> 00:00:02,551
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,551 --> 00:00:05,598
+If you're new here, welcome.
+
+3
+00:00:05,598 --> 00:00:09,187
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:09,187 --> 00:00:13,590
+{fluent}Imagine a shop that has already sold most of its stock for twenty
+
+5
+00:00:13,590 --> 00:00:16,906
+twenty-seven, before it has even made it.
+
+6
+00:00:16,906 --> 00:00:22,378
+That is roughly where Micron, one of the world's biggest memory-chip makers, says it
+
+7
+00:00:22,378 --> 00:00:22,979
+stands.
+
+8
+00:00:22,581 --> 00:00:27,298
+Why are memory chips suddenly so scarce, and what does that mean for the phone or
+
+9
+00:00:27,298 --> 00:00:29,668
+laptop you buy next?
+
+10
+00:00:29,668 --> 00:00:33,468
+I'm Mittal Shah, and today I'll walk you through the numbers, the reason behind
+
+11
+00:00:33,468 --> 00:00:34,690
+them, and who ends up paying.
+
+12
+00:00:35,124 --> 00:00:36,774
+First, what happened.
+
+13
+00:00:36,774 --> 00:00:42,844
+On the seventeenth of December, Micron reported its results for the three months to
+
+14
+00:00:42,844 --> 00:00:44,477
+the third of December.
+
+15
+00:00:44,477 --> 00:00:47,190
+Revenue was sixty-three point six billion dollars.
+
+16
+00:00:47,190 --> 00:00:50,800
+A year earlier, the same quarter brought in thirteen point six billion.
+
+17
+00:00:50,800 --> 00:00:54,348
+That is more than four and a half times as much in one year.
+
+18
+00:00:54,719 --> 00:00:55,842
+Margins jumped too.
+
+19
+00:00:55,842 --> 00:01:00,781
+Gross margin is the share of each dollar of sales left after the direct cost of
+
+20
+00:01:00,781 --> 00:01:01,959
+making the product.
+
+21
+00:01:01,959 --> 00:01:04,552
+Micron's was about eighty-seven per cent.
+
+22
+00:01:04,552 --> 00:01:07,145
+A year earlier it was fifty-six per cent.
+
+23
+00:01:07,145 --> 00:01:12,402
+And for the three months to early March, Micron expects revenue of about sixty-eight
+
+24
+00:01:12,402 --> 00:01:16,759
+billion dollars, give or take one and a half billion.
+
+25
+00:01:17,247 --> 00:01:19,657
+So what are memory chips?
+
+26
+00:01:19,657 --> 00:01:21,647
+Every computer needs two kinds of memory.
+
+27
+00:01:21,647 --> 00:01:26,350
+Working memory, called DRAM, holds what the machine is busy with right now.
+
+28
+00:01:26,350 --> 00:01:31,917
+Storage, called NAND, keeps your photos and files when the power is off.
+
+29
+00:01:31,917 --> 00:01:33,993
+Three big companies dominate DRAM:
+
+30
+00:01:33,993 --> 00:01:37,681
+Samsung and SK Hynix from South Korea, and Micron from America.
+
+31
+00:01:38,004 --> 00:01:39,101
+Now, why the shortage.
+
+32
+00:01:39,101 --> 00:01:46,162
+Artificial intelligence, or AI, data centres need huge amounts of a special memory
+
+33
+00:01:46,162 --> 00:01:48,118
+called HBM, or high-bandwidth memory.
+
+34
+00:01:48,118 --> 00:01:53,521
+It is stacked right beside the AI processor so data can move very fast.
+
+35
+00:01:53,521 --> 00:01:54,749
+But HBM is greedy.
+
+36
+00:01:54,749 --> 00:02:01,138
+For the newest kinds, the same amount of memory uses about three times as many
+
+37
+00:02:01,138 --> 00:02:05,154
+silicon wafers, the thin discs that chips are cut from, as ordinary DRAM.
+
+38
+00:02:05,154 --> 00:02:10,389
+So every factory line switched to HBM leaves less for everything else.
+
+39
+00:02:10,785 --> 00:02:16,149
+On the call with analysts, Micron's chief executive, Sanjay Mehrotra, said the
+
+40
+00:02:16,149 --> 00:02:21,232
+company is "sold out of HBM for calendar 2027, with pricing and volumes finalized."
+
+41
+00:02:21,232 --> 00:02:26,235
+He said eighty per cent of its volume for its current financial year, which runs
+
+42
+00:02:26,235 --> 00:02:32,248
+into twenty twenty-seven, is already committed to customers, and about half of the
+
+43
+00:02:32,248 --> 00:02:33,218
+year after.
+
+44
+00:02:33,218 --> 00:02:34,285
+And he said:
+
+45
+00:02:34,285 --> 00:02:37,714
+"We do not see when supply catches up with demand."
+
+46
+00:02:38,166 --> 00:02:38,766
+Who pays?
+
+47
+00:02:38,694 --> 00:02:44,666
+Phone and laptop makers compete for the same memory, and data centres are taking
+
+48
+00:02:44,666 --> 00:02:45,347
+much of it.
+
+49
+00:02:45,347 --> 00:02:50,031
+Micron itself expects the number of personal computers, or PCs, sold to fall by
+
+50
+00:02:50,031 --> 00:02:55,478
+somewhat more than ten per cent in twenty twenty-six, and again in twenty
+
+51
+00:02:55,478 --> 00:02:57,022
+twenty-seven.
+
+52
+00:02:57,022 --> 00:03:01,858
+It expects the number of smartphones sold to fall by nearly a fifth in twenty
+
+53
+00:03:01,858 --> 00:03:02,549
+twenty-six.
+
+54
+00:03:02,549 --> 00:03:05,479
+That is the company's forecast, not a fact yet.
+
+55
+00:03:05,479 --> 00:03:06,964
+One likely effect:
+
+56
+00:03:06,964 --> 00:03:12,616
+when a key part is scarce, a device may cost more, or come with less memory inside.
+
+57
+00:03:13,013 --> 00:03:14,769
+Is there an India link?
+
+58
+00:03:14,769 --> 00:03:16,482
+Yes, a real one.
+
+59
+00:03:16,482 --> 00:03:21,726
+At the end of February twenty twenty-six, Micron opened a plant in Sanand, in
+
+60
+00:03:21,726 --> 00:03:22,903
+Gujarat.
+
+61
+00:03:22,903 --> 00:03:28,407
+It is India's first semiconductor assembly and test facility, a total investment of
+
+62
+00:03:28,407 --> 00:03:30,500
+two point seven five billion dollars.
+
+63
+00:03:30,500 --> 00:03:33,019
+It does not make the silicon wafers.
+
+64
+00:03:33,019 --> 00:03:37,775
+It assembles and tests memory chips, and builds them into modules.
+
+65
+00:03:37,775 --> 00:03:42,636
+The first made-in-India memory modules went into laptops assembled in India.
+
+66
+00:03:42,636 --> 00:03:47,659
+Micron aims to assemble and test hundreds of millions of chips there by twenty
+
+67
+00:03:47,659 --> 00:03:48,616
+twenty-seven.
+
+68
+00:03:49,027 --> 00:03:50,941
+Here is what we do not know.
+
+69
+00:03:50,941 --> 00:03:53,628
+Whether demand from AI stays this strong.
+
+70
+00:03:53,628 --> 00:03:57,195
+How much of the higher cost reaches shop prices in India.
+
+71
+00:03:57,195 --> 00:04:02,568
+And whether new factories, like Micron's new one in Idaho, due to make its first
+
+72
+00:04:02,568 --> 00:04:07,002
+wafers in mid twenty twenty-seven, arrive in time to ease things.
+
+73
+00:04:07,002 --> 00:04:08,106
+To sum up:
+
+74
+00:04:08,106 --> 00:04:13,391
+AI data centres are absorbing much of the world's memory, and Micron is reporting
+
+75
+00:04:13,391 --> 00:04:14,261
+record results.
+
+76
+00:04:14,261 --> 00:04:19,791
+For the rest of us, the cost may show up quietly, in the price or the specifications
+
+77
+00:04:19,791 --> 00:04:21,666
+of our next phone or laptop.
+
+78
+00:04:21,666 --> 00:04:25,008
+Micron is a listed company, so a quick note:
+
+79
+00:04:25,008 --> 00:04:28,895
+this is news and explanation, not investment advice.
+
+80
+00:04:28,895 --> 00:04:34,846
+Before you go, we covered the money behind all this AI building on the twenty-sixth
+
+81
+00:04:34,846 --> 00:04:37,649
+of October, in our episode "Big AI spending:
+
+82
+00:04:37,649 --> 00:04:39,256
+when does it pay back?".
+
+83
+00:04:39,256 --> 00:04:41,451
+The link is in the description.
+
+84
+00:04:41,451 --> 00:04:44,531
+Thanks for listening, and see you in the next episode.
+
