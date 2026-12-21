@@ -1,0 +1,328 @@
+1
+00:00:00,122 --> 00:00:02,478
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,478 --> 00:00:05,727
+If you're new here, welcome.
+
+3
+00:00:05,727 --> 00:00:09,454
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:09,454 --> 00:00:14,713
+{fluent}Anthropic is one of the biggest names in artificial intelligence.
+
+5
+00:00:14,713 --> 00:00:20,268
+Yet it is reported to be in talks to borrow about seventeen billion dollars, to buy
+
+6
+00:00:20,268 --> 00:00:20,868
+chips.
+
+7
+00:00:20,497 --> 00:00:23,213
+Why would a company like that borrow?
+
+8
+00:00:23,213 --> 00:00:25,885
+And if things go wrong, who is left holding the bill?
+
+9
+00:00:25,885 --> 00:00:26,754
+I'm Mittal Shah.
+
+10
+00:00:26,754 --> 00:00:31,906
+Let's look at how the AI boom is now being paid for, and why central bankers are
+
+11
+00:00:31,906 --> 00:00:32,537
+paying attention.
+
+12
+00:00:32,804 --> 00:00:33,797
+First, what was reported.
+
+13
+00:00:33,797 --> 00:00:40,251
+On the sixteenth of December, news reports said that Anthropic, the company behind
+
+14
+00:00:40,251 --> 00:00:44,453
+the Claude AI models, was in talks with lenders to raise about seventeen billion
+
+15
+00:00:44,453 --> 00:00:46,235
+dollars to buy chips from Nvidia.
+
+16
+00:00:46,235 --> 00:00:51,872
+Three big finance firms, Apollo, Blackstone and Goldman Sachs, were said to be
+
+17
+00:00:51,872 --> 00:00:53,946
+discussing how to arrange it.
+
+18
+00:00:53,946 --> 00:00:59,526
+The talks are at an early stage, and the size and the structure could still change.
+
+19
+00:00:59,526 --> 00:01:02,511
+None of the companies has confirmed the talks.
+
+20
+00:01:02,511 --> 00:01:07,948
+Anthropic and the three firms declined to comment, and Nvidia did not respond.
+
+21
+00:01:08,390 --> 00:01:08,990
+Why chips?
+
+22
+00:01:08,898 --> 00:01:14,564
+Training and running AI models takes enormous computing power, and that runs on
+
+23
+00:01:14,564 --> 00:01:17,607
+specialised chips, many of them made by Nvidia.
+
+24
+00:01:17,607 --> 00:01:22,139
+They are very expensive, and AI companies need a great many of them.
+
+25
+00:01:22,589 --> 00:01:25,553
+So why borrow, rather than pay cash?
+
+26
+00:01:25,553 --> 00:01:29,647
+How this loan would be set up has not been disclosed, but in general, think of a
+
+27
+00:01:29,647 --> 00:01:32,125
+business that needs a fleet of trucks.
+
+28
+00:01:32,125 --> 00:01:33,576
+It could pay for all of them up front.
+
+29
+00:01:33,576 --> 00:01:39,064
+Or it could borrow, keep its cash for other things, and repay the loan over time
+
+30
+00:01:39,064 --> 00:01:40,251
+from what the trucks earn.
+
+31
+00:01:40,251 --> 00:01:42,863
+Chips are the trucks of the AI business.
+
+32
+00:01:42,863 --> 00:01:46,899
+Borrowing spreads the cost over the years the chips are in use.
+
+33
+00:01:47,301 --> 00:01:50,222
+And there is a second player in this story:
+
+34
+00:01:50,222 --> 00:01:52,222
+Nvidia itself.
+
+35
+00:01:52,222 --> 00:01:57,943
+In August twenty twenty-six, Nvidia announced a plan with six large finance firms to
+
+36
+00:01:57,943 --> 00:02:03,971
+help bring in more than five hundred billion dollars of outside money, over time, to
+
+37
+00:02:03,971 --> 00:02:05,332
+pay for computing built on its chips.
+
+38
+00:02:05,332 --> 00:02:07,959
+News reports say this would be the first deal under that plan.
+
+39
+00:02:07,959 --> 00:02:14,058
+And for some projects, news reports say Nvidia may promise to cover part of what the
+
+40
+00:02:14,058 --> 00:02:19,634
+chips are still worth at the end, for up to twenty-five per cent of a project.
+
+41
+00:02:20,077 --> 00:02:22,512
+Now, why do some people worry?
+
+42
+00:02:22,512 --> 00:02:24,041
+Here is the first reason.
+
+43
+00:02:24,041 --> 00:02:26,469
+Chips lose value as newer, faster models arrive.
+
+44
+00:02:26,469 --> 00:02:29,523
+A lender who lends against chips has to ask:
+
+45
+00:02:29,523 --> 00:02:33,720
+what will these be worth in a few years, if the borrower cannot pay?
+
+46
+00:02:34,153 --> 00:02:38,951
+The second reason is what officials call circular financing.
+
+47
+00:02:38,951 --> 00:02:44,368
+That is when a supplier helps fund its own customers, who then use the money to buy
+
+48
+00:02:44,368 --> 00:02:45,583
+the supplier's products.
+
+49
+00:02:45,583 --> 00:02:49,469
+It can make demand look stronger than it would be on its own.
+
+50
+00:02:49,469 --> 00:02:54,733
+The Fed's record came out before this deal was reported, so it does not describe
+
+51
+00:02:54,733 --> 00:02:55,333
+this deal.
+
+52
+00:02:55,563 --> 00:02:59,883
+America's central bank, the Federal Reserve, has been watching this.
+
+53
+00:02:59,883 --> 00:03:05,679
+In the record of its October twenty twenty-six meeting, almost every official raised
+
+54
+00:03:05,679 --> 00:03:10,527
+concerns about what could happen to the financial system if the AI boom disappoints.
+
+55
+00:03:10,527 --> 00:03:15,536
+Its staff pointed to fast-growing AI-related debt, to "circular financing
+
+56
+00:03:15,536 --> 00:03:21,038
+arrangements among AI-related firms", and to "complex and opaque financing
+
+57
+00:03:21,038 --> 00:03:21,778
+structures".
+
+58
+00:03:21,778 --> 00:03:27,756
+Officials said the banking system remained well capitalised, but that weaknesses
+
+59
+00:03:27,756 --> 00:03:29,552
+could emerge rapidly.
+
+60
+00:03:29,987 --> 00:03:31,783
+Is there an India link?
+
+61
+00:03:31,783 --> 00:03:34,350
+Not directly; Indian banks are not named in this story.
+
+62
+00:03:34,350 --> 00:03:39,845
+If the AI build-out stumbled, losses could spread through lenders and markets around
+
+63
+00:03:39,845 --> 00:03:45,125
+the world, but that is a possibility, not something happening today.
+
+64
+00:03:45,493 --> 00:03:46,911
+Here is what we do not know.
+
+65
+00:03:46,911 --> 00:03:49,752
+Whether this deal is signed, and at what size.
+
+66
+00:03:49,752 --> 00:03:52,524
+What exactly the loan would be secured on.
+
+67
+00:03:52,524 --> 00:03:57,606
+And how much of the AI build-out is now funded by borrowed money rather than by
+
+68
+00:03:57,606 --> 00:03:58,206
+profits.
+
+69
+00:03:58,101 --> 00:03:58,917
+To sum up:
+
+70
+00:03:58,917 --> 00:04:04,928
+AI companies are increasingly paying for chips with borrowed money, sometimes with
+
+71
+00:04:04,928 --> 00:04:06,564
+help from the chipmaker itself.
+
+72
+00:04:06,564 --> 00:04:11,486
+That spreads the cost, but it also spreads the risk, and that is why central bankers
+
+73
+00:04:11,486 --> 00:04:13,169
+are watching closely.
+
+74
+00:04:13,169 --> 00:04:17,643
+Anthropic and Nvidia are listed companies, so a quick note:
+
+75
+00:04:17,643 --> 00:04:20,692
+this is news and explanation, not investment advice.
+
+76
+00:04:20,692 --> 00:04:25,748
+Before you go, we asked when big AI spending pays back on the twenty-sixth of
+
+77
+00:04:25,748 --> 00:04:27,408
+October, in "Big AI spending:
+
+78
+00:04:27,408 --> 00:04:33,011
+when does it pay back?", and looked at Anthropic's listing filing on the first of
+
+79
+00:04:33,011 --> 00:04:34,618
+November, in "Anthropic's listing:
+
+80
+00:04:34,618 --> 00:04:36,438
+what the risk factors say".
+
+81
+00:04:36,438 --> 00:04:38,771
+Both links are in the description.
+
+82
+00:04:38,771 --> 00:04:41,903
+Thanks for listening, and see you in the next episode.
+
