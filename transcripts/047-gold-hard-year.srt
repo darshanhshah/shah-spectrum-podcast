@@ -1,0 +1,352 @@
+1
+00:00:00,133 --> 00:00:02,523
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,523 --> 00:00:04,423
+If you're new here, welcome.
+
+3
+00:00:04,423 --> 00:00:09,322
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:09,322 --> 00:00:13,354
+{fluent}In January twenty twenty-six, gold hit a record above five thousand five
+
+5
+00:00:13,354 --> 00:00:15,018
+hundred dollars an ounce.
+
+6
+00:00:15,018 --> 00:00:20,166
+By the middle of December, it was trading around three thousand six hundred to three
+
+7
+00:00:20,166 --> 00:00:21,551
+thousand seven hundred.
+
+8
+00:00:21,551 --> 00:00:23,547
+That is a fall of roughly a third.
+
+9
+00:00:23,547 --> 00:00:28,716
+So what happened to the asset that so many Indian families own, and what does it
+
+10
+00:00:28,716 --> 00:00:29,752
+mean at home?
+
+11
+00:00:30,223 --> 00:00:31,258
+I'm Mittal Shah.
+
+12
+00:00:31,258 --> 00:00:35,576
+Let's look at what moves the price of gold, and why twenty twenty-six has been so
+
+13
+00:00:35,576 --> 00:00:36,184
+hard for it.
+
+14
+00:00:36,540 --> 00:00:37,349
+First, the numbers.
+
+15
+00:00:37,349 --> 00:00:41,357
+In the first eleven months of twenty twenty-six, gold fell by about sixteen per
+
+16
+00:00:41,357 --> 00:00:41,957
+cent.
+
+17
+00:00:41,604 --> 00:00:45,549
+That puts it on course for its worst year since twenty thirteen.
+
+18
+00:00:45,549 --> 00:00:49,683
+From its January record, the fall is close to thirty-five per cent.
+
+19
+00:00:49,683 --> 00:00:56,026
+By one gold industry count, falls this deep have happened only three times since the
+
+20
+00:00:56,026 --> 00:00:56,900
+nineteen seventies.
+
+21
+00:00:57,165 --> 00:00:57,893
+So why did it fall?
+
+22
+00:00:57,893 --> 00:01:00,317
+Two reasons come up again and again:
+
+23
+00:01:00,317 --> 00:01:02,889
+rising interest rates and a strong dollar.
+
+24
+00:01:03,313 --> 00:01:05,071
+Start with interest rates.
+
+25
+00:01:05,071 --> 00:01:06,735
+Gold pays no interest.
+
+26
+00:01:06,735 --> 00:01:09,451
+A bank deposit or a government bond does.
+
+27
+00:01:09,451 --> 00:01:14,081
+When rates are low, holding gold costs you very little in lost interest.
+
+28
+00:01:14,081 --> 00:01:19,773
+When rates rise, that cost goes up, and some investors move their money into things
+
+29
+00:01:19,773 --> 00:01:20,373
+that pay.
+
+30
+00:01:20,255 --> 00:01:24,695
+In twenty twenty-six, rates have been rising in many big economies.
+
+31
+00:01:24,695 --> 00:01:29,759
+America's central bank has raised rates, and markets see a strong chance of another
+
+32
+00:01:29,759 --> 00:01:32,260
+rise in January twenty twenty-seven.
+
+33
+00:01:32,260 --> 00:01:34,885
+Japan and Europe have raised rates too.
+
+34
+00:01:35,350 --> 00:01:36,585
+Now the dollar.
+
+35
+00:01:36,585 --> 00:01:39,316
+Gold is priced in dollars around the world.
+
+36
+00:01:39,316 --> 00:01:44,397
+When the dollar gets stronger, gold becomes more expensive for anyone paying in
+
+37
+00:01:44,397 --> 00:01:46,615
+other currencies, and that tends to weigh on demand.
+
+38
+00:01:46,615 --> 00:01:52,055
+On the sixteenth of December, the dollar hit its highest level in about twenty-one
+
+39
+00:01:52,055 --> 00:01:52,655
+months.
+
+40
+00:01:52,672 --> 00:01:54,612
+Not everyone is selling, though.
+
+41
+00:01:54,612 --> 00:01:56,453
+Central banks kept buying.
+
+42
+00:01:56,453 --> 00:02:00,495
+In the three months to September, they bought about three hundred and twenty tonnes,
+
+43
+00:02:00,495 --> 00:02:03,263
+forty-two per cent more than a year earlier.
+
+44
+00:02:03,263 --> 00:02:06,717
+Many governments are spreading their reserves more widely.
+
+45
+00:02:07,104 --> 00:02:10,215
+Now to India, where the story looks different.
+
+46
+00:02:10,215 --> 00:02:11,689
+Here is a surprise:
+
+47
+00:02:11,689 --> 00:02:14,352
+in rupees, the fall has been much smaller.
+
+48
+00:02:14,352 --> 00:02:19,269
+Up to the eleventh of December, gold in India was down only about four per cent
+
+49
+00:02:19,269 --> 00:02:23,950
+since the start of twenty twenty-six, compared with about fifteen per cent for the
+
+50
+00:02:23,950 --> 00:02:26,678
+world price in dollars over the same period.
+
+51
+00:02:26,678 --> 00:02:29,041
+Much of the gap comes from the rupee.
+
+52
+00:02:29,041 --> 00:02:34,168
+It has weakened against the dollar, so each dollar of gold costs more rupees, and
+
+53
+00:02:34,168 --> 00:02:35,850
+that cushions the drop.
+
+54
+00:02:36,351 --> 00:02:39,341
+And Indian buyers have noticed the lower prices.
+
+55
+00:02:39,341 --> 00:02:44,198
+In November, India's gold imports jumped by about three quarters from October.
+
+56
+00:02:44,198 --> 00:02:48,950
+Jewellery buying picked up, especially for weddings, and money kept flowing into
+
+57
+00:02:48,950 --> 00:02:49,550
+gold funds.
+
+58
+00:02:49,720 --> 00:02:51,592
+But there is a harder side:
+
+59
+00:02:51,592 --> 00:02:52,192
+gold loans.
+
+60
+00:02:51,995 --> 00:02:58,135
+Indian households are estimated to hold as much as twenty-five thousand tonnes of
+
+61
+00:02:58,135 --> 00:02:59,994
+gold, and many borrow against it.
+
+62
+00:02:59,994 --> 00:03:03,064
+The gold loan market has doubled in two years, to about twenty-three lakh crore
+
+63
+00:03:03,064 --> 00:03:03,663
+rupees.
+
+64
+00:03:03,614 --> 00:03:09,944
+The rules cap such a loan at seventy-five to eighty-five per cent of the gold's
+
+65
+00:03:09,944 --> 00:03:11,287
+value, depending on the size of the loan.
+
+66
+00:03:11,287 --> 00:03:16,428
+When the price falls, the same gold is worth less, so some loans have gone over that
+
+67
+00:03:16,428 --> 00:03:17,028
+cap.
+
+68
+00:03:16,708 --> 00:03:23,309
+The borrower is then asked to repay part of the loan or add more gold; if not, the
+
+69
+00:03:23,309 --> 00:03:24,156
+lender can auction the gold.
+
+70
+00:03:24,156 --> 00:03:28,887
+Lenders have reportedly asked the Reserve Bank to give borrowers six more months
+
+71
+00:03:28,887 --> 00:03:30,400
+before auctions begin.
+
+72
+00:03:30,400 --> 00:03:32,561
+The Reserve Bank has not commented.
+
+73
+00:03:32,954 --> 00:03:34,683
+Here is what we do not know.
+
+74
+00:03:34,683 --> 00:03:39,709
+Whether interest rates keep rising in twenty twenty-seven.
+
+75
+00:03:39,709 --> 00:03:41,975
+Which way the dollar and the rupee move.
+
+76
+00:03:41,975 --> 00:03:46,013
+And whether the Reserve Bank gives gold-loan borrowers more time.
+
+77
+00:03:46,013 --> 00:03:47,102
+To sum up:
+
+78
+00:03:47,102 --> 00:03:52,416
+gold is on course for its hardest year in more than a decade, mainly because rates
+
+79
+00:03:52,416 --> 00:03:54,348
+rose and the dollar grew stronger.
+
+80
+00:03:54,348 --> 00:03:59,841
+In India, a weaker rupee softened the blow, but some families who borrowed against
+
+81
+00:03:59,841 --> 00:04:01,344
+their gold are feeling it.
+
+82
+00:04:01,344 --> 00:04:06,804
+Before you go, we looked ahead to Japan's expected rate rise on the sixteenth of
+
+83
+00:04:06,804 --> 00:04:10,790
+December, in "Japan is set to raise rates a third time this year:
+
+84
+00:04:10,790 --> 00:04:17,211
+why a small step in Tokyo matters everywhere", and at India's own rate rise on the
+
+85
+00:04:17,211 --> 00:04:21,676
+seventh of December, in "Why the RBI raised rates to six per cent, and what it means
+
+86
+00:04:21,676 --> 00:04:22,276
+for your loan".
+
+87
+00:04:22,269 --> 00:04:24,274
+Both links are in the description.
+
+88
+00:04:24,274 --> 00:04:27,467
+Thanks for listening, and see you in the next episode.
+
