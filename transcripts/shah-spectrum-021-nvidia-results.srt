@@ -1,6 +1,6 @@
 1
 00:00:00,127 --> 00:00:02,472
-{happy}Hello, and welcome to Shah Spectrum.
+Hello, and welcome to Shah Spectrum.
 
 2
 00:00:02,472 --> 00:00:05,522
@@ -32,7 +32,7 @@ about, and what nobody knows yet.
 
 9
 00:00:28,230 --> 00:00:34,116
-{fluent}On the eleventh of November, the board of Nvidia accepted the resignation of
+On the eleventh of November, the board of Nvidia accepted the resignation of
 
 10
 00:00:34,116 --> 00:00:39,321
@@ -292,5 +292,5 @@ The link is in the description.
 
 74
 00:04:14,269 --> 00:04:17,674
-{happy}Thanks for listening, and see you in the next episode!
+Thanks for listening, and see you in the next episode!
 

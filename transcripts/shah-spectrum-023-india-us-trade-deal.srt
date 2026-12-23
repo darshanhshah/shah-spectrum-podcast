@@ -1,6 +1,6 @@
 1
 00:00:00,123 --> 00:00:02,467
-{happy}Hello, and welcome to Shah Spectrum.
+Hello, and welcome to Shah Spectrum.
 
 2
 00:00:02,467 --> 00:00:04,419
@@ -12,7 +12,7 @@ If you're back again, it's lovely to have you with us.
 
 4
 00:00:08,455 --> 00:00:13,704
-{happy}In February, India and the United States announced a trade deal.
+In February, India and the United States announced a trade deal.
 
 5
 00:00:13,704 --> 00:00:16,810
@@ -28,7 +28,7 @@ waiting for?
 
 8
 00:00:22,953 --> 00:00:25,355
-{happy}Hi, I'm Mittal Shah.
+Hi, I'm Mittal Shah.
 
 9
 00:00:25,355 --> 00:00:27,083
@@ -36,7 +36,7 @@ Let's walk through it, step by step.
 
 10
 00:00:27,083 --> 00:00:28,635
-{fluent}First, what was announced.
+First, what was announced.
 
 11
 00:00:28,635 --> 00:00:33,099
@@ -284,5 +284,5 @@ The open question is what India will pay compared with its rivals.
 
 72
 00:04:00,118 --> 00:04:03,130
-{happy}Thanks for listening, and see you in the next episode!
+Thanks for listening, and see you in the next episode!
 

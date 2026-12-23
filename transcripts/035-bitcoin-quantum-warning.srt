@@ -1,6 +1,6 @@
 1
 00:00:00,147 --> 00:00:02,913
-{happy}Hello, and welcome to Shah Spectrum.
+Hello, and welcome to Shah Spectrum.
 
 2
 00:00:02,913 --> 00:00:05,027
@@ -12,7 +12,7 @@ If you're back again, it's lovely to have you with us.
 
 4
 00:00:08,148 --> 00:00:13,745
-{happy}Imagine a lock that millions of people trust, and a warning that a future
+Imagine a lock that millions of people trust, and a warning that a future
 
 5
 00:00:13,745 --> 00:00:16,730
@@ -32,7 +32,7 @@ That, in short, is why bitcoin had such a rough Thursday.
 
 9
 00:00:29,320 --> 00:00:31,505
-{happy}Hi, I'm Mittal Shah.
+Hi, I'm Mittal Shah.
 
 10
 00:00:31,505 --> 00:00:34,150
@@ -40,7 +40,7 @@ Stay with me, and this will make sense.
 
 11
 00:00:34,150 --> 00:00:35,663
-{fluent}First, what happened.
+First, what happened.
 
 12
 00:00:35,663 --> 00:00:42,043
@@ -292,7 +292,7 @@ encryption is not yet known to exist, though one may come in the coming decade.
 
 74
 00:04:20,385 --> 00:04:22,755
-{happy}To sum up:
+To sum up:
 
 75
 00:04:22,755 --> 00:04:27,671
@@ -308,7 +308,7 @@ owners may never move them.
 
 78
 00:04:34,035 --> 00:04:37,620
-{happy}This is news and explanation, not investment advice.
+This is news and explanation, not investment advice.
 
 79
 00:04:37,620 --> 00:04:44,123
@@ -324,5 +324,5 @@ why the old link broke in November", on the first of December.
 
 82
 00:04:50,552 --> 00:04:53,998
-{happy}Thanks for listening, and see you in the next episode!
+Thanks for listening, and see you in the next episode!
 

@@ -1,6 +1,6 @@
 1
-00:00:00,122 --> 00:00:02,459
-{happy}Hello, and welcome to Shah Spectrum.
+00:00:00,143 --> 00:00:02,459
+Hello, and welcome to Shah Spectrum.
 
 2
 00:00:02,459 --> 00:00:04,550
@@ -11,15 +11,15 @@ If you're new here, welcome.
 If you're back again, it's lovely to have you with us.
 
 4
-00:00:08,815 --> 00:00:12,861
-{happy}Last month, countries from around the world spent two weeks in Turkey trying
+00:00:08,815 --> 00:00:12,604
+Last month, countries from around the world spent two weeks in Turkey trying to
 
 5
-00:00:12,861 --> 00:00:16,686
-to agree on climate action, and walked away with no deal.
+00:00:12,604 --> 00:00:16,175
+agree on climate action, and walked away with no deal.
 
 6
-00:00:16,686 --> 00:00:18,455
+00:00:16,175 --> 00:00:18,455
 The surprise is who said no.
 
 7
@@ -31,63 +31,63 @@ It was not mainly the oil producers.
 It was Europe, and a group of small nations, several of them low-lying islands.
 
 9
-00:00:26,655 --> 00:00:31,710
+00:00:26,655 --> 00:00:30,244
 So why would the countries that want the most climate action block a climate deal?
 
 10
-00:00:31,710 --> 00:00:32,970
-{happy}I'm Mittal Shah.
+00:00:30,244 --> 00:00:31,710
+I'm Mittal Shah.
 
 11
-00:00:32,970 --> 00:00:36,358
+00:00:31,710 --> 00:00:35,468
 Let's find out what broke in the room, and what still matters for India.
 
 12
-00:00:36,358 --> 00:00:37,592
-{fluent}First, what happened.
+00:00:35,468 --> 00:00:37,592
+First, what happened.
 
 13
-00:00:37,592 --> 00:00:44,873
+00:00:37,592 --> 00:00:42,838
 The United Nations climate summit is known as the Conference of the Parties, or COP,
 
 14
-00:00:44,873 --> 00:00:47,346
+00:00:42,838 --> 00:00:45,502
 and the meeting was meeting number thirty-one.
 
 15
-00:00:47,346 --> 00:00:49,796
+00:00:45,502 --> 00:00:47,346
 That's why it was COP thirty-one.
 
 16
-00:00:49,796 --> 00:00:53,414
+00:00:47,346 --> 00:00:51,483
 It met in Antalya, a city on Turkey's southern coast.
 
 17
-00:00:53,414 --> 00:00:55,619
+00:00:51,483 --> 00:00:55,619
 It was due to end on Friday, the twentieth of November.
 
 18
-00:00:55,619 --> 00:01:01,771
+00:00:55,619 --> 00:01:00,892
 Talks ran two extra days, making it the longest of these summits on record, and on
 
 19
-00:01:01,771 --> 00:01:07,815
+00:01:00,892 --> 00:01:06,071
 Sunday, the twenty-second, the deal, called the Antalya Pact, was not adopted.
 
 20
-00:01:07,815 --> 00:01:12,672
+00:01:06,071 --> 00:01:12,383
 The last time one of these summits broke down like this was in The Hague, in the
 
 21
-00:01:12,672 --> 00:01:13,471
+00:01:12,383 --> 00:01:13,422
 year two thousand.
 
 22
-00:01:13,851 --> 00:01:15,545
+00:01:13,814 --> 00:01:15,219
 Here is the key rule.
 
 23
-00:01:15,545 --> 00:01:18,492
+00:01:15,219 --> 00:01:18,492
 At these summits, decisions are made by consensus.
 
 24
@@ -95,47 +95,47 @@ At these summits, decisions are made by consensus.
 There is no vote.
 
 25
-00:01:20,749 --> 00:01:24,953
+00:01:20,749 --> 00:01:24,395
 If even a few countries formally object, the text cannot pass.
 
 26
-00:01:24,953 --> 00:01:31,087
+00:01:24,395 --> 00:01:29,494
 And this time, the European Union, Norway, Panama, the Marshall Islands and a few
 
 27
-00:01:31,087 --> 00:01:32,236
+00:01:29,494 --> 00:01:30,934
 other small nations objected.
 
 28
-00:01:32,542 --> 00:01:35,092
+00:01:31,352 --> 00:01:35,092
 Their reason was what the pact's final draft left out.
 
 29
-00:01:35,092 --> 00:01:40,515
+00:01:35,092 --> 00:01:39,625
 Three years ago, in Dubai, countries had agreed to move away from fossil fuels:
 
 30
-00:01:40,515 --> 00:01:41,367
+00:01:39,625 --> 00:01:40,515
 coal, oil and gas.
 
 31
-00:01:41,367 --> 00:01:43,546
+00:01:40,515 --> 00:01:43,546
 That draft did not mention fossil fuels at all.
 
 32
-00:01:43,546 --> 00:01:48,281
+00:01:43,546 --> 00:01:46,701
 The European Union called that "unconscionable".
 
 33
-00:01:48,281 --> 00:01:51,567
+00:01:46,701 --> 00:01:51,567
 Instead, the draft leaned on carbon capture, which means trapping carbon dioxide
 
 34
-00:01:51,567 --> 00:01:54,925
+00:01:51,567 --> 00:01:54,525
 from chimneys and factories, then storing or reusing it.
 
 35
-00:01:54,925 --> 00:02:00,561
+00:01:54,525 --> 00:02:00,561
 It asked for capture at the scale of about a billion tonnes a year by twenty
 
 36
@@ -143,27 +143,27 @@ It asked for capture at the scale of about a billion tonnes a year by twenty
 thirty-five.
 
 37
-00:02:01,543 --> 00:02:02,598
+00:02:01,543 --> 00:02:02,599
 To see the gap:
 
 38
-00:02:02,598 --> 00:02:08,735
+00:02:02,599 --> 00:02:08,736
 the energy sector released about thirty-eight billion tonnes of carbon dioxide in
 
 39
-00:02:08,735 --> 00:02:10,207
+00:02:08,736 --> 00:02:10,209
 twenty twenty-five.
 
 40
-00:02:10,207 --> 00:02:13,398
+00:02:10,209 --> 00:02:13,400
 So even that goal would cover less than three per cent.
 
 41
-00:02:13,823 --> 00:02:15,315
+00:02:13,821 --> 00:02:15,314
 Then there was money.
 
 42
-00:02:15,315 --> 00:02:19,369
+00:02:15,314 --> 00:02:19,369
 Poorer countries need help to adapt to floods, heat and failing crops.
 
 43
@@ -183,19 +183,19 @@ The money that actually flowed in twenty twenty-four was around thirty billion,
 roughly a tenth of what will be needed by twenty thirty-five.
 
 47
-00:02:36,584 --> 00:02:40,537
+00:02:36,584 --> 00:02:40,165
 An earlier draft had a yearly money target, and it was cut.
 
 48
-00:02:40,537 --> 00:02:44,844
+00:02:40,165 --> 00:02:44,844
 What was left was a call to triple adaptation money, with no starting point to
 
 49
-00:02:44,844 --> 00:02:45,655
+00:02:44,844 --> 00:02:45,656
 triple from.
 
 50
-00:02:46,119 --> 00:02:48,444
+00:02:46,117 --> 00:02:48,444
 So, two sides, each unhappy.
 
 51
@@ -203,11 +203,11 @@ So, two sides, each unhappy.
 One side said the pact was weak on fossil fuels.
 
 52
-00:02:51,325 --> 00:02:56,850
+00:02:51,325 --> 00:02:56,852
 The other side, including a group called the Like-Minded Developing Countries, which
 
 53
-00:02:56,850 --> 00:03:00,735
+00:02:56,852 --> 00:03:00,738
 India spoke for, said the pact was weak on money and on fairness.
 
 54
@@ -223,11 +223,11 @@ India's argument is that rich countries caused most of the warming so far, so th
 should cut first and pay more.
 
 57
-00:03:08,740 --> 00:03:13,434
+00:03:08,740 --> 00:03:14,417
 Speaking for that group, India said developed countries had refused to engage on
 
 58
-00:03:13,434 --> 00:03:15,879
+00:03:14,417 --> 00:03:15,879
 climate finance.
 
 59
@@ -247,11 +247,11 @@ India's environment minister, Bhupender Yadav, said afterwards:
 "The absence of a final agreement does not pause climate action." He pointed to over
 
 63
-00:03:35,906 --> 00:03:41,470
+00:03:35,906 --> 00:03:41,473
 a hundred and seventy gigawatts of solar power already built in India.
 
 64
-00:03:41,904 --> 00:03:44,180
+00:03:41,903 --> 00:03:44,180
 And not everything collapsed.
 
 65
@@ -271,32 +271,32 @@ up in stages.
 And a fresh worldwide review of progress has begun.
 
 69
-00:03:57,862 --> 00:03:59,830
+00:03:57,862 --> 00:04:00,228
 But one piece was left hanging:
 
 70
-00:03:59,830 --> 00:04:04,698
+00:04:00,228 --> 00:04:06,080
 countries made no decision to continue the regular talks on cutting emissions.
 
 71
-00:04:05,061 --> 00:04:06,331
+00:04:06,513 --> 00:04:08,039
 So what do we not know?
 
 72
-00:04:06,331 --> 00:04:11,389
+00:04:08,039 --> 00:04:13,451
 Whether the next summit, COP thirty-two in Addis Ababa, Ethiopia, can repair this.
 
 73
-00:04:11,389 --> 00:04:17,169
+00:04:13,451 --> 00:04:18,047
 And whether action now shifts to smaller groups of willing countries, outside the
 
 74
-00:04:17,169 --> 00:04:17,769
+00:04:18,047 --> 00:04:18,647
 full room.
 
 75
-00:04:17,738 --> 00:04:19,247
-{happy}To sum up:
+00:04:18,500 --> 00:04:19,247
+To sum up:
 
 76
 00:04:19,247 --> 00:04:21,831
@@ -324,5 +324,5 @@ There is no ambiguity in the science."
 
 82
 00:04:44,072 --> 00:04:47,124
-{happy}Thanks for listening, and see you in the next episode!
+Thanks for listening, and see you in the next episode!
 
