@@ -1,0 +1,312 @@
+1
+00:00:00,129 --> 00:00:02,574
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,574 --> 00:00:05,605
+If you're new here, welcome.
+
+3
+00:00:05,605 --> 00:00:09,755
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:09,755 --> 00:00:14,026
+{fluent}Picture a factory that is busier than ever, shipping goods all over the
+
+5
+00:00:14,026 --> 00:00:18,643
+world, while the families of the people who work there keep a tight grip on their
+
+6
+00:00:18,643 --> 00:00:19,243
+wallets.
+
+7
+00:00:19,077 --> 00:00:23,976
+That, in a sentence, is China's economy at the end of twenty twenty-six.
+
+8
+00:00:23,976 --> 00:00:26,238
+How can both be true at once?
+
+9
+00:00:26,238 --> 00:00:27,063
+I'm Mittal Shah.
+
+10
+00:00:27,063 --> 00:00:30,628
+Let's look at what the World Bank found, and why it matters well beyond China.
+
+11
+00:00:31,078 --> 00:00:32,735
+First, what happened.
+
+12
+00:00:32,735 --> 00:00:37,629
+On the twenty-first of December, the World Bank published its latest report on
+
+13
+00:00:37,629 --> 00:00:39,008
+China's economy.
+
+14
+00:00:39,008 --> 00:00:44,132
+It raised its forecast for growth in twenty twenty-six to four point five per cent,
+
+15
+00:00:44,132 --> 00:00:47,238
+a little higher than it expected in July.
+
+16
+00:00:47,238 --> 00:00:52,159
+But it expects growth to slow, to four point three per cent in twenty twenty-seven,
+
+17
+00:00:52,159 --> 00:00:54,369
+and four point two per cent in twenty twenty-eight.
+
+18
+00:00:54,785 --> 00:00:57,138
+China is moving at two speeds.
+
+19
+00:00:57,138 --> 00:00:59,933
+The fast one is selling to the rest of the world.
+
+20
+00:00:59,933 --> 00:01:04,942
+Between July and October, China's goods exports were thirty per cent higher than a
+
+21
+00:01:04,942 --> 00:01:07,787
+year earlier, measured in dollars.
+
+22
+00:01:07,787 --> 00:01:13,491
+Exports of high-tech manufactured goods grew even faster, by almost forty-nine per
+
+23
+00:01:13,491 --> 00:01:14,091
+cent.
+
+24
+00:01:13,725 --> 00:01:17,673
+Older products, like clothes, textiles and toys, grew by about thirteen per cent.
+
+25
+00:01:17,673 --> 00:01:23,218
+The World Bank expects export growth to slow after the middle of twenty
+
+26
+00:01:23,218 --> 00:01:27,818
+twenty-seven, as global demand for products linked to artificial intelligence, or
+
+27
+00:01:27,818 --> 00:01:28,585
+AI, cools.
+
+28
+00:01:29,188 --> 00:01:30,742
+Now the slow speed:
+
+29
+00:01:30,742 --> 00:01:32,049
+people at home.
+
+30
+00:01:32,049 --> 00:01:36,684
+In the three months to September, spending per person, after taking out price
+
+31
+00:01:36,684 --> 00:01:39,001
+changes, grew just two point seven per cent.
+
+32
+00:01:39,001 --> 00:01:41,026
+That is slower than incomes grew.
+
+33
+00:01:41,026 --> 00:01:46,786
+In other words, incomes are rising, but families are holding back a bigger share.
+
+34
+00:01:46,786 --> 00:01:49,085
+The World Bank gives three reasons:
+
+35
+00:01:49,085 --> 00:01:54,287
+a soft jobs market, falling property prices, and fading government support for
+
+36
+00:01:54,287 --> 00:01:55,731
+consumer purchases.
+
+37
+00:01:56,120 --> 00:01:57,975
+Property matters a lot here.
+
+38
+00:01:57,975 --> 00:02:02,160
+For many Chinese families, a flat is an important store of wealth.
+
+39
+00:02:02,160 --> 00:02:06,201
+When its price falls, people feel poorer, even if their pay has not changed.
+
+40
+00:02:06,201 --> 00:02:09,404
+Local governments are also investing less.
+
+41
+00:02:09,404 --> 00:02:14,087
+Their spending on things like roads and buildings was six point six per cent lower
+
+42
+00:02:14,087 --> 00:02:17,241
+in the first ten months of twenty twenty-six than a year earlier.
+
+43
+00:02:17,583 --> 00:02:18,963
+What does the World Bank suggest?
+
+44
+00:02:18,963 --> 00:02:24,365
+In its words, "Persistent domestic demand weakness and external uncertainty call for
+
+45
+00:02:24,365 --> 00:02:30,392
+more supportive macroeconomic policy." Macroeconomic policy means the tools a
+
+46
+00:02:30,392 --> 00:02:35,213
+government and its central bank use to steer the whole economy.
+
+47
+00:02:35,213 --> 00:02:38,993
+Its director for China, Tatiana Rosito, said:
+
+48
+00:02:38,993 --> 00:02:44,337
+"Investing more in people can help improve household well-being, boost productivity,
+
+49
+00:02:44,337 --> 00:02:45,639
+and support domestic demand."
+
+50
+00:02:46,026 --> 00:02:48,008
+Is there an India link?
+
+51
+00:02:48,008 --> 00:02:50,032
+Yes, a direct one.
+
+52
+00:02:50,032 --> 00:02:54,234
+In the year to March twenty twenty-six, India bought one hundred and thirty-one
+
+53
+00:02:54,234 --> 00:03:00,252
+point six billion dollars of goods from China, and sold it only about nineteen and a
+
+54
+00:03:00,252 --> 00:03:01,027
+half billion.
+
+55
+00:03:01,027 --> 00:03:07,381
+That left a gap, or trade deficit, of about one hundred and twelve billion dollars.
+
+56
+00:03:07,381 --> 00:03:12,431
+And from April to August twenty twenty-six, India's imports from China were about
+
+57
+00:03:12,431 --> 00:03:15,249
+twenty-seven per cent higher than a year earlier.
+
+58
+00:03:15,249 --> 00:03:21,094
+When Chinese factories make more than Chinese families buy, some of the extra is
+
+59
+00:03:21,094 --> 00:03:21,746
+sold abroad.
+
+60
+00:03:21,746 --> 00:03:26,808
+Where Chinese goods are cheaper, they can help Indian buyers and manufacturers who
+
+61
+00:03:26,808 --> 00:03:27,408
+need parts.
+
+62
+00:03:27,228 --> 00:03:31,431
+But they also compete hard with Indian factories making the same things.
+
+63
+00:03:31,840 --> 00:03:33,920
+Three questions are still open.
+
+64
+00:03:33,920 --> 00:03:37,927
+Whether China will actually shift its spending towards households.
+
+65
+00:03:37,927 --> 00:03:41,308
+How fast global demand for AI products cools.
+
+66
+00:03:41,308 --> 00:03:46,841
+And what happens to trade when China's truce with America reaches its end date, the
+
+67
+00:03:46,841 --> 00:03:48,255
+tenth of January twenty twenty-seven.
+
+68
+00:03:48,255 --> 00:03:49,589
+To sum up:
+
+69
+00:03:49,589 --> 00:03:51,830
+China is growing, but on one leg.
+
+70
+00:03:51,830 --> 00:03:57,045
+Its factories are racing ahead, while its families hold back.
+
+71
+00:03:57,045 --> 00:04:02,192
+Until people at home feel confident enough to spend, much of what China makes is
+
+72
+00:04:02,192 --> 00:04:06,471
+likely to go on looking for buyers abroad, including in India.
+
+73
+00:04:06,471 --> 00:04:12,422
+Before you go, in our episode of the seventeenth of December, we covered the Trump
+
+74
+00:04:12,422 --> 00:04:13,219
+and Xi dinner:
+
+75
+00:04:13,219 --> 00:04:14,572
+"Trump and Xi's Miami dinner:
+
+76
+00:04:14,572 --> 00:04:18,694
+what China says was agreed, and the 10 January deadline".
+
+77
+00:04:18,694 --> 00:04:20,758
+The link is in the description.
+
+78
+00:04:20,758 --> 00:04:23,507
+Thanks for listening, and see you in the next episode.
+
