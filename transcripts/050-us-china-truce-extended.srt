@@ -1,0 +1,312 @@
+1
+00:00:00,137 --> 00:00:02,701
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,701 --> 00:00:04,801
+If you're new here, welcome.
+
+3
+00:00:04,801 --> 00:00:07,896
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:07,896 --> 00:00:13,973
+{fluent}Less than three weeks before a trade truce between America and China was due
+
+5
+00:00:13,973 --> 00:00:18,101
+to run out, the two sides gave themselves more time.
+
+6
+00:00:18,101 --> 00:00:22,752
+But days earlier, Congress had passed a bill that China says it will answer.
+
+7
+00:00:22,752 --> 00:00:24,220
+So is this calm, or just a pause?
+
+8
+00:00:24,759 --> 00:00:26,586
+I'm Mittal Shah.
+
+9
+00:00:26,586 --> 00:00:30,445
+Let's unpack what was extended, and why both sides chose time over a deal.
+
+10
+00:00:30,923 --> 00:00:32,846
+First, what happened.
+
+11
+00:00:32,846 --> 00:00:37,440
+On Wednesday, the twenty-third of December, America's Treasury Secretary, Scott
+
+12
+00:00:37,440 --> 00:00:42,542
+Bessent, and its trade representative, Jamieson Greer, said in a joint statement
+
+13
+00:00:42,542 --> 00:00:46,976
+that the truce will now run to the tenth of July twenty twenty-seven.
+
+14
+00:00:46,976 --> 00:00:50,096
+It had been due to end on the tenth of January.
+
+15
+00:00:50,096 --> 00:00:54,941
+On the twenty-fourth, China's commerce ministry confirmed it, and said details on
+
+16
+00:00:54,941 --> 00:00:59,293
+how it will be put into practice will come later.
+
+17
+00:00:59,807 --> 00:01:01,287
+What is this truce?
+
+18
+00:01:01,287 --> 00:01:06,759
+A truce here means both sides agreed to pause some of their weapons in a trade war.
+
+19
+00:01:06,759 --> 00:01:12,894
+It began as a ninety-day pause in May twenty twenty-five, became a one-year truce
+
+20
+00:01:12,894 --> 00:01:17,425
+that October, in Busan, in South Korea, and has now been extended twice.
+
+21
+00:01:17,425 --> 00:01:22,901
+Along the way, America cut the extra tariffs it had added on Chinese goods from as
+
+22
+00:01:22,901 --> 00:01:28,207
+high as one hundred and forty-five per cent to thirty per cent.
+
+23
+00:01:28,207 --> 00:01:32,882
+China cut its own from one hundred and twenty-five per cent to ten per cent.
+
+24
+00:01:32,882 --> 00:01:35,637
+A tariff is a tax on imported goods.
+
+25
+00:01:35,637 --> 00:01:41,028
+America also paused a rule that would have widened its export limits to more
+
+26
+00:01:41,028 --> 00:01:41,725
+companies.
+
+27
+00:01:41,725 --> 00:01:47,369
+China paused export controls on rare earths, metals used in everything from phone
+
+28
+00:01:47,369 --> 00:01:52,781
+speakers to electric cars, and agreed to issue licences so American buyers could
+
+29
+00:01:52,781 --> 00:01:53,968
+keep getting them.
+
+30
+00:01:54,329 --> 00:01:55,404
+Why more time, and not a deal?
+
+31
+00:01:55,404 --> 00:01:58,221
+Each side explains it in its own words.
+
+32
+00:01:58,221 --> 00:02:03,841
+The American statement said the extension "avoids unnecessary disruption to the
+
+33
+00:02:03,841 --> 00:02:09,212
+economy, while we intensify our efforts to restore critical industries".
+
+34
+00:02:09,212 --> 00:02:14,296
+China's commerce ministry said the extension "meets the expectations of the people
+
+35
+00:02:14,296 --> 00:02:15,256
+of both countries".
+
+36
+00:02:15,256 --> 00:02:20,542
+Six months gives both sides room to keep talking without a deadline right on top of
+
+37
+00:02:20,542 --> 00:02:21,142
+them.
+
+38
+00:02:21,115 --> 00:02:22,486
+Now, the complication:
+
+39
+00:02:22,486 --> 00:02:23,257
+chips.
+
+40
+00:02:23,257 --> 00:02:28,612
+Advanced computer chips power artificial intelligence, or AI, and America limits
+
+41
+00:02:28,612 --> 00:02:30,791
+which ones can be sold to China.
+
+42
+00:02:30,791 --> 00:02:35,392
+Just before the extension, Congress passed a bill to tighten those limits.
+
+43
+00:02:35,392 --> 00:02:42,160
+The Senate passed it on the twentieth of December without a single objection, and
+
+44
+00:02:42,160 --> 00:02:46,825
+the House on the twenty-first, three hundred and thirty-one votes to none.
+
+45
+00:02:46,825 --> 00:02:52,147
+It would restrict sales of advanced chips and of some machines used to make them,
+
+46
+00:02:52,147 --> 00:02:58,532
+and require American approval for some foreign cloud companies to use powerful AI
+
+47
+00:02:58,532 --> 00:02:59,132
+chips.
+
+48
+00:02:58,769 --> 00:03:03,404
+On the twenty-fourth of December, President Trump said in an interview:
+
+49
+00:03:03,404 --> 00:03:07,897
+"I think it's a bill that can cause lots of problems but I'm going to sign it."
+
+50
+00:03:08,306 --> 00:03:10,145
+China has issued a warning.
+
+51
+00:03:10,145 --> 00:03:15,431
+Its foreign ministry said China "will respond with resolute countermeasures" if
+
+52
+00:03:15,431 --> 00:03:17,500
+America does not halt the bill.
+
+53
+00:03:17,500 --> 00:03:21,054
+Reports say Beijing is weighing new export controls on rare earths if it is signed.
+
+54
+00:03:21,054 --> 00:03:24,109
+That is being considered, not decided.
+
+55
+00:03:24,109 --> 00:03:29,694
+So the truce pauses one fight while another one, over chips, is heating up.
+
+56
+00:03:30,110 --> 00:03:31,772
+Is there an India link?
+
+57
+00:03:31,772 --> 00:03:33,411
+Only a possible one.
+
+58
+00:03:33,411 --> 00:03:37,918
+Six more months of calm can mean fewer sudden shocks to global trade and to prices
+
+59
+00:03:37,918 --> 00:03:40,721
+of goods made in China.
+
+60
+00:03:40,721 --> 00:03:45,861
+But if the chip fight spreads into rare earths, factories everywhere that need those
+
+61
+00:03:45,861 --> 00:03:48,622
+metals, including in India, could feel it.
+
+62
+00:03:48,622 --> 00:03:50,875
+That depends on what each side does next.
+
+63
+00:03:51,251 --> 00:03:53,078
+Here is what we still do not know.
+
+64
+00:03:53,078 --> 00:03:56,774
+When the chip bill will be signed, and what China will do in return.
+
+65
+00:03:56,774 --> 00:03:59,765
+What the promised details of the extension will say.
+
+66
+00:03:59,765 --> 00:04:03,888
+And whether six months leads to a lasting deal, or just another deadline.
+
+67
+00:04:03,888 --> 00:04:04,757
+To sum up:
+
+68
+00:04:04,757 --> 00:04:11,157
+America and China have pushed their trade truce to the tenth of July, keeping
+
+69
+00:04:11,157 --> 00:04:13,285
+tariffs lower and rare earths flowing.
+
+70
+00:04:13,285 --> 00:04:18,095
+But a new fight over chips is building alongside it, so the calm is real for now,
+
+71
+00:04:18,095 --> 00:04:19,325
+and fragile.
+
+72
+00:04:19,325 --> 00:04:24,979
+Before you go, we covered the Trump and Xi dinner on the seventeenth of December, in
+
+73
+00:04:24,979 --> 00:04:26,988
+"Trump and Xi's Miami dinner:
+
+74
+00:04:26,988 --> 00:04:29,866
+what China says was agreed, and the 10 January deadline".
+
+75
+00:04:29,866 --> 00:04:32,808
+Back then, no extension had been announced.
+
+76
+00:04:32,808 --> 00:04:34,742
+Since then, the truce has been extended.
+
+77
+00:04:34,742 --> 00:04:36,845
+The link is in the description.
+
+78
+00:04:36,845 --> 00:04:40,175
+Thanks for listening, and see you in the next episode.
+
