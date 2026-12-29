@@ -1,0 +1,304 @@
+1
+00:00:00,131 --> 00:00:02,741
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,741 --> 00:00:06,018
+If you're new here, welcome.
+
+3
+00:00:06,018 --> 00:00:09,962
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:09,962 --> 00:00:15,117
+{fluent}In November, onions in India cost more than twice what they did a year
+
+5
+00:00:15,117 --> 00:00:15,717
+earlier.
+
+6
+00:00:15,601 --> 00:00:17,626
+Garlic was up by about two-thirds.
+
+7
+00:00:17,626 --> 00:00:21,677
+And yet India's economy is growing at close to eight per cent.
+
+8
+00:00:21,677 --> 00:00:27,002
+As twenty twenty-six ends, how can an economy feel so strong and so pricey at the
+
+9
+00:00:27,002 --> 00:00:27,886
+same time?
+
+10
+00:00:27,886 --> 00:00:33,326
+I'm Mittal Shah, and today I'd like to give you a simple year-end check-up on India:
+
+11
+00:00:33,326 --> 00:00:36,593
+what grew, what got dearer, and what to watch next.
+
+12
+00:00:37,020 --> 00:00:37,732
+Start with growth.
+
+13
+00:00:37,732 --> 00:00:43,260
+In the three months from July to September twenty twenty-six, India's economy was
+
+14
+00:00:43,260 --> 00:00:46,582
+seven point nine per cent bigger than a year earlier.
+
+15
+00:00:46,582 --> 00:00:50,346
+The quarter before, it grew seven point eight per cent.
+
+16
+00:00:50,346 --> 00:00:53,958
+Factories did well, growing more than nine per cent.
+
+17
+00:00:53,958 --> 00:00:56,813
+So did construction, at almost ten per cent.
+
+18
+00:00:56,813 --> 00:01:02,270
+Investment, such as spending on machines and buildings, was up more than ten per
+
+19
+00:01:02,270 --> 00:01:02,870
+cent.
+
+20
+00:01:02,523 --> 00:01:05,653
+Spending by households rose about seven per cent.
+
+21
+00:01:06,021 --> 00:01:08,257
+But not every part shared in it.
+
+22
+00:01:08,257 --> 00:01:10,493
+Farming grew just two point one per cent.
+
+23
+00:01:10,493 --> 00:01:12,729
+Mining shrank by about five per cent.
+
+24
+00:01:12,729 --> 00:01:17,029
+Now hold on to the word farming, because food comes next.
+
+25
+00:01:17,628 --> 00:01:19,104
+Now, prices.
+
+26
+00:01:19,104 --> 00:01:21,308
+Inflation is how fast prices rise.
+
+27
+00:01:21,308 --> 00:01:26,443
+In November, retail prices were six point one seven per cent higher than a year
+
+28
+00:01:26,443 --> 00:01:31,187
+earlier, up from six point zero nine per cent in October.
+
+29
+00:01:31,187 --> 00:01:35,337
+The Reserve Bank of India aims for four per cent, and treats six per cent as the top
+
+30
+00:01:35,337 --> 00:01:36,789
+of its comfort band.
+
+31
+00:01:36,789 --> 00:01:41,725
+So prices are now above that line for a second month.
+
+32
+00:01:42,177 --> 00:01:44,244
+Food is a big part of the push.
+
+33
+00:01:44,244 --> 00:01:48,459
+Food prices were nine point zero four per cent higher than a year earlier.
+
+34
+00:01:48,459 --> 00:01:51,641
+Onions were up about one hundred and eighteen per cent.
+
+35
+00:01:51,641 --> 00:01:54,527
+Garlic, about sixty-six per cent.
+
+36
+00:01:54,527 --> 00:01:57,086
+Sugar, about thirty-three per cent.
+
+37
+00:01:57,086 --> 00:01:58,743
+Not everything rose.
+
+38
+00:01:58,743 --> 00:02:04,238
+Tomatoes were about nineteen per cent cheaper, and potatoes about seventeen per cent
+
+39
+00:02:04,238 --> 00:02:04,838
+cheaper.
+
+40
+00:02:05,030 --> 00:02:07,423
+Here is the part that is easy to miss.
+
+41
+00:02:07,423 --> 00:02:13,999
+Inflation in villages was six point seven four per cent, but in cities it was five
+
+42
+00:02:13,999 --> 00:02:15,195
+point four six per cent.
+
+43
+00:02:15,195 --> 00:02:15,915
+Why the gap?
+
+44
+00:02:15,915 --> 00:02:22,152
+One reason is that families in villages usually spend a bigger share of their money
+
+45
+00:02:22,152 --> 00:02:22,752
+on food.
+
+46
+00:02:22,600 --> 00:02:26,030
+So when food gets dearer, their whole budget feels it more.
+
+47
+00:02:26,416 --> 00:02:28,630
+That brings us to the Reserve Bank.
+
+48
+00:02:28,630 --> 00:02:34,688
+On the fourth of December, it raised its main interest rate, the repo rate, which it
+
+49
+00:02:34,688 --> 00:02:39,383
+charges banks for short-term loans, from five and a half per cent to six per cent.
+
+50
+00:02:39,383 --> 00:02:44,325
+It also raised its forecast for growth this financial year, which ends in March
+
+51
+00:02:44,325 --> 00:02:47,806
+twenty twenty-seven, to seven point five per cent.
+
+52
+00:02:47,806 --> 00:02:52,822
+As we explained earlier this month, strong spending can itself push prices up, and
+
+53
+00:02:52,822 --> 00:02:55,419
+dearer loans are meant to cool it.
+
+54
+00:02:55,419 --> 00:03:01,012
+It expects inflation of about six point three per cent in the October to December
+
+55
+00:03:01,012 --> 00:03:04,618
+quarter, and about six point one per cent from January to March.
+
+56
+00:03:04,618 --> 00:03:10,125
+And it warned about risks such as El Niño, a warming of the Pacific Ocean that can
+
+57
+00:03:10,125 --> 00:03:16,292
+mean weaker rains in India, low water in reservoirs, and the price of crude oil.
+
+58
+00:03:16,732 --> 00:03:18,567
+Three things are worth watching.
+
+59
+00:03:18,567 --> 00:03:24,068
+First, the December inflation figure, due on the twelfth of January twenty
+
+60
+00:03:24,068 --> 00:03:24,981
+twenty-seven.
+
+61
+00:03:24,981 --> 00:03:29,670
+Second, the winter crops now being sown, which will help shape food prices next
+
+62
+00:03:29,670 --> 00:03:30,270
+spring.
+
+63
+00:03:29,922 --> 00:03:34,603
+And third, whether higher rates slow spending more than the Reserve Bank expects.
+
+64
+00:03:34,603 --> 00:03:35,328
+To sum up:
+
+65
+00:03:35,328 --> 00:03:41,621
+from April to September twenty twenty-six, India's economy kept up a fast pace, led
+
+66
+00:03:41,621 --> 00:03:44,470
+by factories, building and investment.
+
+67
+00:03:44,470 --> 00:03:49,692
+But farms lagged, food got much dearer, and villages saw higher inflation than
+
+68
+00:03:49,692 --> 00:03:50,292
+cities.
+
+69
+00:03:50,199 --> 00:03:53,935
+Against that background, the Reserve Bank has raised rates even while growth is
+
+70
+00:03:53,935 --> 00:03:54,535
+strong.
+
+71
+00:03:54,204 --> 00:03:59,843
+The test for twenty twenty-seven is whether price rises slow down without the
+
+72
+00:03:59,843 --> 00:04:02,112
+economy slowing too much.
+
+73
+00:04:02,112 --> 00:04:07,860
+Before you go, we explained the Reserve Bank's rate rise on the seventh of December,
+
+74
+00:04:07,860 --> 00:04:13,108
+in "Why the RBI raised rates to 6%, and what it means for your loan".
+
+75
+00:04:13,108 --> 00:04:15,009
+The link is in the description.
+
+76
+00:04:15,009 --> 00:04:18,035
+Thanks for listening, and see you in the next episode.
+
