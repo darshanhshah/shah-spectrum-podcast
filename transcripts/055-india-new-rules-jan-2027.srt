@@ -1,0 +1,284 @@
+1
+00:00:00,129 --> 00:00:02,604
+{happy}Hello, and welcome to Shah Spectrum.
+
+2
+00:00:02,604 --> 00:00:05,833
+If you're new here, welcome.
+
+3
+00:00:05,833 --> 00:00:09,338
+If you're back again, it's lovely to have you with us.
+
+4
+00:00:09,338 --> 00:00:12,329
+{fluent}A new year in India brings a new set of rules.
+
+5
+00:00:12,329 --> 00:00:17,156
+From the first of January twenty twenty-seven, several changes touch your phone,
+
+6
+00:00:17,156 --> 00:00:20,574
+your bank account, your loans and your online shopping.
+
+7
+00:00:20,574 --> 00:00:23,734
+Most of them are aimed at one problem:
+
+8
+00:00:23,734 --> 00:00:24,334
+fraud.
+
+9
+00:00:23,991 --> 00:00:27,705
+So what has changed, and what should you actually do differently?
+
+10
+00:00:28,070 --> 00:00:28,923
+I'm Mittal Shah.
+
+11
+00:00:28,923 --> 00:00:32,184
+Let's go through the rules that matter most, one by one.
+
+12
+00:00:32,548 --> 00:00:33,891
+First, your messaging apps.
+
+13
+00:00:33,891 --> 00:00:39,142
+New accounts on apps such as WhatsApp, Telegram and Signal must now be tied to the
+
+14
+00:00:39,142 --> 00:00:43,160
+SIM you sign up with, which has to be inside your main phone.
+
+15
+00:00:43,160 --> 00:00:45,219
+This is called SIM binding.
+
+16
+00:00:45,219 --> 00:00:51,627
+The telecom department ordered it because, in its words, accounts kept working after
+
+17
+00:00:51,627 --> 00:00:54,586
+a SIM was "removed, deactivated or moved abroad".
+
+18
+00:00:54,586 --> 00:01:00,601
+Scammers used that gap to run anonymous accounts, including for so-called "digital
+
+19
+00:01:00,601 --> 00:01:05,346
+arrest" frauds, where callers pretend to be police or officials.
+
+20
+00:01:05,346 --> 00:01:09,829
+The department put losses from cyber fraud at more than twenty-two thousand eight
+
+21
+00:01:09,829 --> 00:01:11,362
+hundred crore rupees in twenty twenty-four.
+
+22
+00:01:11,362 --> 00:01:17,003
+Existing accounts will be checked in stages, and linked web versions can keep
+
+23
+00:01:17,003 --> 00:01:21,027
+working, though they will be logged out from time to time.
+
+24
+00:01:21,027 --> 00:01:22,549
+One possibility:
+
+25
+00:01:22,549 --> 00:01:27,619
+Indians living abroad who keep an Indian number, but not that SIM in their phone,
+
+26
+00:01:27,619 --> 00:01:29,966
+could find new accounts harder to set up.
+
+27
+00:01:30,355 --> 00:01:35,546
+Second, if you are hit by online payment fraud, there is now a safety net.
+
+28
+00:01:35,546 --> 00:01:40,892
+Under the Reserve Bank's new framework, victims who lose up to fifty thousand rupees
+
+29
+00:01:40,892 --> 00:01:45,578
+can claim back eighty-five per cent of the loss, capped at twenty-five thousand
+
+30
+00:01:45,578 --> 00:01:46,870
+rupees.
+
+31
+00:01:46,870 --> 00:01:48,189
+There is a catch:
+
+32
+00:01:48,189 --> 00:01:54,312
+you must report the fraud to your bank, and to the national cybercrime helpline, one
+
+33
+00:01:54,312 --> 00:01:58,889
+nine three zero, or its website, within five calendar days.
+
+34
+00:01:58,889 --> 00:02:03,521
+You can claim only once in your life, and the scheme covers frauds that happen in
+
+35
+00:02:03,521 --> 00:02:07,053
+the twelve months from the first of January twenty twenty-seven.
+
+36
+00:02:07,053 --> 00:02:12,843
+It also covers cases where someone tricked you into sharing a one-time password.
+
+37
+00:02:12,843 --> 00:02:15,609
+So the practical lesson is simple:
+
+38
+00:02:15,609 --> 00:02:17,564
+report fast, and to both places.
+
+39
+00:02:17,985 --> 00:02:19,089
+Third, bank alerts.
+
+40
+00:02:19,089 --> 00:02:25,511
+Banks must send an SMS alert for every digital payment above five hundred rupees.
+
+41
+00:02:25,511 --> 00:02:26,861
+For smaller payments, they can choose.
+
+42
+00:02:26,861 --> 00:02:32,485
+The idea is that you spot a payment you did not make before it is too late.
+
+43
+00:02:32,897 --> 00:02:33,497
+Fourth, loans.
+
+44
+00:02:33,444 --> 00:02:39,156
+A lender can no longer push insurance or investment products onto your loan without
+
+45
+00:02:39,156 --> 00:02:40,118
+your clear consent.
+
+46
+00:02:40,118 --> 00:02:45,239
+If something was wrongly sold to you, you can get a refund and compensation.
+
+47
+00:02:45,239 --> 00:02:50,768
+And recovery agents chasing unpaid loans should normally contact borrowers only
+
+48
+00:02:50,768 --> 00:02:55,970
+between eight in the morning and seven in the evening, with calls recorded and kept
+
+49
+00:02:55,970 --> 00:02:56,638
+for six months.
+
+50
+00:02:56,978 --> 00:02:58,088
+Fifth, online shopping.
+
+51
+00:02:58,088 --> 00:03:03,193
+When a shopping site shows a discount, it must now also show the lowest price that
+
+52
+00:03:03,193 --> 00:03:06,403
+item sold for in the previous thirty days.
+
+53
+00:03:06,403 --> 00:03:11,314
+That makes it harder to inflate a price one week and "cut" it the next.
+
+54
+00:03:11,314 --> 00:03:16,687
+Paid, or sponsored, listings in search results must also be clearly labelled.
+
+55
+00:03:17,078 --> 00:03:18,457
+What ties these together?
+
+56
+00:03:18,457 --> 00:03:23,245
+Most of the rules try to make digital money safer and selling fairer, by putting
+
+57
+00:03:23,245 --> 00:03:26,510
+more duty on apps, banks and sellers.
+
+58
+00:03:26,510 --> 00:03:31,703
+The fraud scheme, in particular, means a victim of a small fraud no longer carries
+
+59
+00:03:31,703 --> 00:03:33,312
+the whole loss alone.
+
+60
+00:03:33,701 --> 00:03:35,734
+Here is what we do not know yet.
+
+61
+00:03:35,734 --> 00:03:40,557
+How smoothly the SIM checks will work for existing accounts, especially for people
+
+62
+00:03:40,557 --> 00:03:42,369
+who travel or live abroad.
+
+63
+00:03:42,369 --> 00:03:45,703
+How quickly banks will pay fraud claims in practice.
+
+64
+00:03:45,703 --> 00:03:50,193
+And whether recovery agents and shopping sites will follow the new rules closely.
+
+65
+00:03:50,193 --> 00:03:51,181
+To sum up:
+
+66
+00:03:51,181 --> 00:03:56,026
+from the first of January, India's new rules tie messaging apps to your SIM, give
+
+67
+00:03:56,026 --> 00:04:01,730
+fraud victims a way to get most of a small loss back if they report within five
+
+68
+00:04:01,730 --> 00:04:05,529
+days, and set clearer limits on how loans and discounts are sold.
+
+69
+00:04:05,529 --> 00:04:08,226
+If you remember one thing, make it this:
+
+70
+00:04:08,226 --> 00:04:12,213
+report fraud fast, and to both your bank and the helpline.
+
+71
+00:04:12,213 --> 00:04:15,299
+Thanks for listening, and see you in the next episode.
+
