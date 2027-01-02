@@ -1,6 +1,6 @@
 1
 00:00:00,165 --> 00:00:04,062
-{fluent}Hello, and a very warm welcome to Shah Spectrum.
+Hello, and a very warm welcome to Shah Spectrum.
 
 2
 00:00:04,062 --> 00:00:09,130
@@ -44,7 +44,7 @@ artificial intelligence.
 
 12
 00:00:40,752 --> 00:00:44,224
-{fluent}First, the numbers, so we are clear about the day.
+First, the numbers, so we are clear about the day.
 
 13
 00:00:44,224 --> 00:00:49,361
@@ -240,7 +240,7 @@ can change fast.
 
 61
 00:03:31,497 --> 00:03:32,688
-{fluent}To sum up:
+To sum up:
 
 62
 00:03:32,688 --> 00:03:34,529

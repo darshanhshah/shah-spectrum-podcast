@@ -1,6 +1,6 @@
 1
 00:00:00,141 --> 00:00:02,697
-{happy}Hello, and welcome to Shah Spectrum.
+Hello, and welcome to Shah Spectrum.
 
 2
 00:00:02,697 --> 00:00:04,730
@@ -12,7 +12,7 @@ If you're back again, it's lovely to have you with us.
 
 4
 00:00:07,836 --> 00:00:13,779
-{happy}Imagine buying a share in a very well-known company, and then reading in its
+Imagine buying a share in a very well-known company, and then reading in its
 
 5
 00:00:13,779 --> 00:00:19,887
@@ -32,7 +32,7 @@ So what do its new shareholders actually own?
 
 9
 00:00:25,916 --> 00:00:27,135
-{happy}I'm Mittal Shah.
+I'm Mittal Shah.
 
 10
 00:00:27,135 --> 00:00:30,445
@@ -40,7 +40,7 @@ Come along, and we'll see who really holds the power here.
 
 11
 00:00:30,445 --> 00:00:31,463
-{fluent}First, what happened.
+First, what happened.
 
 12
 00:00:31,463 --> 00:00:36,681
@@ -192,7 +192,7 @@ when the founders' share will end.
 
 49
 00:02:46,007 --> 00:02:47,207
-{happy}To sum up:
+To sum up:
 
 50
 00:02:47,207 --> 00:02:51,244
@@ -212,7 +212,7 @@ story behind the headline!
 
 54
 00:02:59,531 --> 00:03:03,812
-{happy}This is news and explanation, not investment advice.
+This is news and explanation, not investment advice.
 
 55
 00:03:03,812 --> 00:03:05,005

@@ -1,6 +1,6 @@
 1
 00:00:00,147 --> 00:00:03,752
-{happy}Hello, and a very warm welcome to Shah Spectrum.
+Hello, and a very warm welcome to Shah Spectrum.
 
 2
 00:00:03,752 --> 00:00:05,793
@@ -40,7 +40,7 @@ recorded.
 
 11
 00:00:29,340 --> 00:00:32,981
-{fluent}The exchange is Binance, the largest in the world.
+The exchange is Binance, the largest in the world.
 
 12
 00:00:32,981 --> 00:00:38,453
@@ -304,7 +304,7 @@ recovered, or whether the attribution will be confirmed by officials.
 
 77
 00:04:15,022 --> 00:04:16,158
-{happy}To sum up:
+To sum up:
 
 78
 00:04:16,158 --> 00:04:21,758

@@ -1,6 +1,6 @@
 1
 00:00:00,140 --> 00:00:02,819
-{happy}Hello, and welcome to Shah Spectrum.
+Hello, and welcome to Shah Spectrum.
 
 2
 00:00:02,819 --> 00:00:05,054
@@ -12,7 +12,7 @@ If you're back again, it's lovely to have you with us.
 
 4
 00:00:08,972 --> 00:00:14,981
-{happy}America's S-and-P five hundred index had its best week since April last year.
+America's S-and-P five hundred index had its best week since April last year.
 
 5
 00:00:14,981 --> 00:00:18,975
@@ -24,7 +24,7 @@ So why did bitcoin stop moving with tech shares?
 
 7
 00:00:22,154 --> 00:00:23,452
-{happy}I'm Mittal Shah.
+I'm Mittal Shah.
 
 8
 00:00:23,452 --> 00:00:26,020
@@ -32,7 +32,7 @@ Let's look at what is going on underneath.
 
 9
 00:00:26,020 --> 00:00:26,724
-{fluent}First, what happened.
+First, what happened.
 
 10
 00:00:26,724 --> 00:00:32,786
@@ -260,7 +260,7 @@ And we do not know what the Fed will do.
 
 66
 00:03:30,538 --> 00:03:31,445
-{happy}To sum up:
+To sum up:
 
 67
 00:03:31,445 --> 00:03:37,009
@@ -284,7 +284,7 @@ Why, exactly, is still debated.
 
 72
 00:03:46,913 --> 00:03:51,714
-{happy}This is news and explanation, not investment advice.
+This is news and explanation, not investment advice.
 
 73
 00:03:51,714 --> 00:03:57,996
@@ -304,5 +304,5 @@ You can find it in our episode list.
 
 77
 00:04:06,781 --> 00:04:09,826
-{happy}Thanks for listening, and see you in the next episode!
+Thanks for listening, and see you in the next episode!
 

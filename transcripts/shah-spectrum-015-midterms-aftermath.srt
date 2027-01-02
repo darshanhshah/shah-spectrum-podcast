@@ -1,6 +1,6 @@
 1
 00:00:00,134 --> 00:00:03,259
-{fluent}Hello, and a very warm welcome to Shah Spectrum.
+Hello, and a very warm welcome to Shah Spectrum.
 
 2
 00:00:03,259 --> 00:00:05,246
@@ -36,7 +36,7 @@ only looks connected.
 
 10
 00:00:32,444 --> 00:00:33,905
-{fluent}The result is in.
+The result is in.
 
 11
 00:00:33,905 --> 00:00:39,819
@@ -292,7 +292,7 @@ Any of these can change the picture quickly.
 
 74
 00:04:08,680 --> 00:04:09,715
-{fluent}To sum up:
+To sum up:
 
 75
 00:04:09,715 --> 00:04:12,349
